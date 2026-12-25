@@ -1,0 +1,46 @@
+# What each backend would do with the captured traces. DERIVED FROM evidence.tsv (docs, source, tests, issues); NOT RUN.
+# probes: P1 official-content chat span, gen_ai.input.messages as an array of maps (v0.1.0 form) | P2 official operation.details log record
+#         P3 openinference-genai span carrying input.value + llm.* and a JSON-string gen_ai.input.messages | P4 openinference-default span (no gen_ai.* key)
+#         P5 official invoke_agent and invoke_workflow spans
+# outcome codes: yes, no, part (partly), or the name of what wins
+backend	probe	outcome	basis (evidence.tsv rows)
+langfuse	P1	no	anyvalue: kvlistValue kept as the JSON text of the OTLP wrapper, so each message arrives as a wrapper string
+langfuse	P2	no	logs: no logs endpoint
+langfuse	P3	input.value	content: input.value comes before gen_ai.input.messages in the extraction order
+langfuse	P4	yes	type: openinference.span.kind; tokens: llm.token_count.*
+langfuse	P5	part	type: invoke_agent -> AGENT; invoke_workflow not in the table (open issue #21489)
+mlflow	P1	yes	anyvalue: kvlist and arrays decoded; content: gen_ai.input.messages read
+mlflow	P2	no	logs: no OTLP logs route
+mlflow	P3	input.value	content: the OpenInference translator runs first
+mlflow	P4	yes	type: openinference.span.kind mapped; tokens: llm.token_count.*
+mlflow	P5	part	type: invoke_agent -> AGENT; invoke_workflow not mapped
+opik	P1	yes	anyvalue: kvlist and arrays converted to JSON; content: gen_ai.input.* prefix rule
+opik	P2	no	logs: docs say GenAI log records are not read
+opik	P3	both	content: gen_ai.input.* and input.value both reach the span input through prefix rules
+opik	P4	part	type: LLM spans typed through llm.model_name / llm.token_count.*; agent and tool spans stay general; tokens: llm.token_count.*
+opik	P5	no	type: invoke_agent and invoke_workflow map to general; Opik has no agent type
+phoenix	P1	no	content: the converter accepts JSON strings only; non-string values yield an empty list
+phoenix	P2	no	logs: no OTLP logs receiver
+phoenix	P3	OpenInference	content: a span that already has llm.*_messages keeps its own
+phoenix	P4	yes	type: openinference.span.kind is native
+phoenix	P5	part	type: invoke_agent -> AGENT; invoke_workflow gives no kind
+signoz	P1	yes	anyvalue: arrays stored as their JSON string form; content: the message view takes a JSON string or a structured value
+signoz	P2	no	logs: stored in the logs store, but the message view reads span attributes only
+signoz	P3	gen_ai.input.messages	type: a gen_ai.* key the SDK wrote is never overwritten
+signoz	P4	part	type: keys copied onto gen_ai.*, but gen_ai.operation.name gets the raw kind (LLM, AGENT); tokens: llm.token_count.*
+signoz	P5	yes	type: gen_ai.agent.name is a gate key and both spans carry it
+skywalking	P1	part	anyvalue: kept as it arrived in otlp storage; no message view; the analysers' text form of the array is not valid JSON
+skywalking	P2	no	logs: stored in the log store; the GenAI analyser reads spans only
+skywalking	P3	n/a	content: no message view
+skywalking	P4	no	model: a span without gen_ai.response.model is skipped; tokens: llm.token_count.* not read
+skywalking	P5	no	type: no LLM, agent or tool span types
+jaeger	P1	yes	anyvalue: memory and ClickHouse keep the structure, ES/Cassandra store JSON text, which the UI parses; content: gen_ai.input.messages read
+jaeger	P2	no	logs: no logs pipeline
+jaeger	P3	gen_ai.input.messages	content: gen_ai.input.messages is read first; input.value and llm.* are not read
+jaeger	P4	no	type: no gen_ai.* key, so the GenAI view does not apply; shown as plain spans
+jaeger	P5	yes	type: invoke_agent and invoke_workflow -> agent
+openobserve	P1	yes	anyvalue: kvlist and arrays become JSON (numbers as strings), stored as JSON text
+openobserve	P2	no	logs: log stream only; the LLM processor reads spans and span events
+openobserve	P3	gen_ai.input.messages	content: gen_ai.input.messages comes before llm.input_messages.* and input.value, which are then deleted
+openobserve	P4	yes	type: openinference.span.kind mapped onto gen_ai.operation.name (CHAIN -> chain); tokens: llm.token_count.*
+openobserve	P5	yes	type: invoke_agent and invoke_workflow are known values

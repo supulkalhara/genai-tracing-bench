@@ -1,0 +1,87 @@
+{
+ "family": "openinference",
+ "workload": "handoff",
+ "calls": [
+  {
+   "usage": {
+    "requests": 1,
+    "input_tokens": 25,
+    "input_tokens_details": "InputTokensDetails(cache_write_tokens=8, cached_tokens=5, cache_write_tokens_details=None)",
+    "output_tokens": 12,
+    "output_tokens_details": "OutputTokensDetails(reasoning_tokens=3)",
+    "total_tokens": 37,
+    "request_usage_entries": []
+   },
+   "response_id": "resp-mock-7094c94876d66843",
+   "output": [
+    {
+     "arguments": "{\"value\": \"mock-value\"}",
+     "call_id": "call_mock_001",
+     "name": "transfer_to_billing_agent",
+     "type": "function_call",
+     "id": "fc_mock_001",
+     "async_": null,
+     "caller": null,
+     "namespace": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "usage": {
+    "requests": 1,
+    "input_tokens": 25,
+    "input_tokens_details": "InputTokensDetails(cache_write_tokens=8, cached_tokens=5, cache_write_tokens_details=None)",
+    "output_tokens": 12,
+    "output_tokens_details": "OutputTokensDetails(reasoning_tokens=3)",
+    "total_tokens": 37,
+    "request_usage_entries": []
+   },
+   "response_id": "resp-mock-22c62ea5aa612d98",
+   "output": [
+    {
+     "arguments": "{\"invoice_id\": \"mock-invoice_id\"}",
+     "call_id": "call_mock_002",
+     "name": "lookup_invoice",
+     "type": "function_call",
+     "id": "fc_mock_002",
+     "async_": null,
+     "caller": null,
+     "namespace": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "usage": {
+    "requests": 1,
+    "input_tokens": 25,
+    "input_tokens_details": "InputTokensDetails(cache_write_tokens=8, cached_tokens=5, cache_write_tokens_details=None)",
+    "output_tokens": 12,
+    "output_tokens_details": "OutputTokensDetails(reasoning_tokens=3)",
+    "total_tokens": 37,
+    "request_usage_entries": []
+   },
+   "response_id": "resp-mock-e712793a8d1ab853",
+   "output": [
+    {
+     "id": "msg-mock-001",
+     "content": [
+      {
+       "annotations": [],
+       "text": "This is a response from the mock server.",
+       "type": "output_text",
+       "logprobs": null
+      }
+     ],
+     "role": "assistant",
+     "status": "completed",
+     "type": "message",
+     "phase": null
+    }
+   ]
+  }
+ ],
+ "final_output": "This is a response from the mock server.",
+ "last_agent": "billing_agent"
+}

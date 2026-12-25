@@ -1,0 +1,6 @@
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/tracing-bench/venvs/official-legacy/lib/python3.12/site-packages/opentelemetry/instrumentation/openai_v2/__init__.py", line 96, in <module>
+    from .instruments import Instruments
+  File "~/.cache/tracing-bench/venvs/official-legacy/lib/python3.12/site-packages/opentelemetry/instrumentation/openai_v2/instruments.py", line 2, in <module>
+    from opentelemetry.util.genai.instruments import (
+ModuleNotFoundError: No module named 'opentelemetry.util.genai.instruments'

@@ -1,0 +1,1515 @@
+{
+ "samples": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "name": "telemetry.sdk.language",
+      "value": "python",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.name",
+      "value": "opentelemetry",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.version",
+      "value": "1.46.2",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.instance.id",
+      "value": "c70b6b8b-37ee-4829-88ea-c4b1a2291b8f",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.name",
+      "value": "tracing-bench",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     }
+    ],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "instrumentation_scope": {
+    "name": "opentelemetry.instrumentation.genai.openai",
+    "version": "1.4b0",
+    "schema_url": "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev",
+    "attributes": [],
+    "dropped_attributes_count": 0,
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "log": {
+    "event_name": "gen_ai.client.inference.operation.details",
+    "severity_number": 5,
+    "severity_text": "",
+    "body": null,
+    "attributes": [
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "server.address",
+      "value": "127.0.0.1",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "server.port",
+      "value": 8099,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "gen_ai.request.max_tokens",
+      "value": 64,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.max_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.max_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "stop"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "chatcmpl-mock-stream-001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 6,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.stream",
+      "value": true,
+      "type": "boolean",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.stream",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.stream' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.temperature",
+      "value": 0.2,
+      "type": "double",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.temperature",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.temperature' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.service_tier",
+      "value": "default",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.response.service_tier"
+         },
+         "message": "Attribute 'gen_ai.response.service_tier' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.response.time_to_first_chunk",
+      "value": 0.011295583099126816,
+      "type": "double",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.time_to_first_chunk",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.time_to_first_chunk' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": [],
+      "type": null,
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": [],
+      "type": null,
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "log",
+         "signal_name": "gen_ai.client.inference.operation.details"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "trace_id": "fe9e7d7a3b2d1eaf0c160284c0d3145b",
+    "span_id": "1b54f716e578f74f",
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "not_stable",
+       "context": {
+        "event_name": "gen_ai.client.inference.operation.details",
+        "stability": "development"
+       },
+       "message": "Event 'gen_ai.client.inference.operation.details' is not stable; stability = development.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "error.type"
+       },
+       "message": "Conditionally required attribute 'error.type' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.conversation.compacted"
+       },
+       "message": "Recommended attribute 'gen_ai.conversation.compacted' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.conversation.id"
+       },
+       "message": "Conditionally required attribute 'gen_ai.conversation.id' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.input.messages_ref"
+       },
+       "message": "Opt-in attribute 'gen_ai.input.messages_ref' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.output.messages_ref"
+       },
+       "message": "Opt-in attribute 'gen_ai.output.messages_ref' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.output.type"
+       },
+       "message": "Conditionally required attribute 'gen_ai.output.type' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.prompt.name"
+       },
+       "message": "Conditionally required attribute 'gen_ai.prompt.name' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.prompt.variables"
+       },
+       "message": "Opt-in attribute 'gen_ai.prompt.variables' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.prompt.version"
+       },
+       "message": "Conditionally required attribute 'gen_ai.prompt.version' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.choice.count"
+       },
+       "message": "Conditionally required attribute 'gen_ai.request.choice.count' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.frequency_penalty"
+       },
+       "message": "Recommended attribute 'gen_ai.request.frequency_penalty' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.presence_penalty"
+       },
+       "message": "Recommended attribute 'gen_ai.request.presence_penalty' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.previous_response.id"
+       },
+       "message": "Recommended attribute 'gen_ai.request.previous_response.id' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.reasoning.level"
+       },
+       "message": "Recommended attribute 'gen_ai.request.reasoning.level' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.seed"
+       },
+       "message": "Conditionally required attribute 'gen_ai.request.seed' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.stop_sequences"
+       },
+       "message": "Recommended attribute 'gen_ai.request.stop_sequences' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "conditionally_required_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.top_k"
+       },
+       "message": "Conditionally required attribute 'gen_ai.request.top_k' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.request.top_p"
+       },
+       "message": "Recommended attribute 'gen_ai.request.top_p' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.system_instructions"
+       },
+       "message": "Opt-in attribute 'gen_ai.system_instructions' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.system_instructions_ref"
+       },
+       "message": "Opt-in attribute 'gen_ai.system_instructions_ref' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.tool.definitions"
+       },
+       "message": "Opt-in attribute 'gen_ai.tool.definitions' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "opt_in_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.tool.definitions_ref"
+       },
+       "message": "Opt-in attribute 'gen_ai.tool.definitions_ref' is not present.",
+       "level": "information",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.audio.cache_read.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.audio.cache_read.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.audio.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.audio.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.audio.output_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.audio.output_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.cache_read.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.cache_read.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.cache_write.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.cache_write.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.image.cache_read.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.image.cache_read.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.image.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.image.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.image.output_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.image.output_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.reasoning.output_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.reasoning.output_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.text.cache_read.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.text.cache_read.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.text.input_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.text.input_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "recommended_attribute_not_present",
+       "context": {
+        "attribute_key": "gen_ai.usage.text.output_tokens"
+       },
+       "message": "Recommended attribute 'gen_ai.usage.text.output_tokens' is not present.",
+       "level": "improvement",
+       "signal_type": "log",
+       "signal_name": "gen_ai.client.inference.operation.details"
+      }
+     ],
+     "highest_advice_level": "improvement"
+    },
+    "timestamp": "2026-12-21T10:13:03.135654+00:00"
+   }
+  },
+  {
+   "resource": {
+    "attributes": [
+     {
+      "name": "telemetry.sdk.language",
+      "value": "python",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.name",
+      "value": "opentelemetry",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.version",
+      "value": "1.46.2",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.instance.id",
+      "value": "c70b6b8b-37ee-4829-88ea-c4b1a2291b8f",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.name",
+      "value": "tracing-bench",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     }
+    ],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "instrumentation_scope": {
+    "name": "opentelemetry.instrumentation.genai.openai",
+    "version": "1.4b0",
+    "schema_url": "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev",
+    "attributes": [],
+    "dropped_attributes_count": 0,
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "span": {
+    "name": "chat gpt-4o-mini",
+    "kind": "client",
+    "status": {
+     "code": "unset",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "server.address",
+      "value": "127.0.0.1",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "server.port",
+      "value": 8099,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "gen_ai.request.max_tokens",
+      "value": 64,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.max_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.max_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "stop"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "chatcmpl-mock-stream-001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 6,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.stream",
+      "value": true,
+      "type": "boolean",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.stream",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.stream' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.temperature",
+      "value": 0.2,
+      "type": "double",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.temperature",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.temperature' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.service_tier",
+      "value": "default",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.response.service_tier"
+         },
+         "message": "Attribute 'gen_ai.response.service_tier' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.response.time_to_first_chunk",
+      "value": 0.011295583099126816,
+      "type": "double",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.time_to_first_chunk",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.time_to_first_chunk' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": [],
+      "type": null,
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": [],
+      "type": null,
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "chat gpt-4o-mini"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    },
+    "trace_id": "fe9e7d7a3b2d1eaf0c160284c0d3145b",
+    "span_id": "1b54f716e578f74f",
+    "start_time": "2026-12-21T10:13:03.123788+00:00",
+    "end_time": "2026-12-21T10:13:03.135742+00:00"
+   }
+  }
+ ],
+ "statistics": {
+  "total_entities": 50,
+  "total_entities_by_type": {
+   "instrumentation_scope": 2,
+   "resource": 2,
+   "log": 1,
+   "attribute": 44,
+   "span": 1
+  },
+  "total_advisories": 65,
+  "advice_level_counts": {
+   "information": 15,
+   "violation": 2,
+   "improvement": 48
+  },
+  "highest_advice_level_counts": {
+   "violation": 2,
+   "improvement": 29
+  },
+  "no_advice_count": 19,
+  "advice_type_counts": {
+   "opt_in_attribute_not_present": 7,
+   "conditionally_required_attribute_not_present": 8,
+   "recommended_attribute_not_present": 19,
+   "not_stable": 29,
+   "missing_attribute": 2
+  },
+  "advice_message_counts": {
+   "Recommended attribute 'gen_ai.usage.text.cache_read.input_tokens' is not present.": 1,
+   "Opt-in attribute 'gen_ai.output.messages_ref' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.audio.output_tokens' is not present.": 1,
+   "Conditionally required attribute 'gen_ai.request.seed' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.reasoning.output_tokens' is not present.": 1,
+   "Attribute 'gen_ai.provider.name' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.": 2,
+   "Recommended attribute 'gen_ai.usage.text.output_tokens' is not present.": 1,
+   "Recommended attribute 'gen_ai.request.stop_sequences' is not present.": 1,
+   "Attribute 'gen_ai.output.messages' is not stable; stability = development.": 2,
+   "Recommended attribute 'gen_ai.usage.text.input_tokens' is not present.": 1,
+   "Attribute 'gen_ai.response.service_tier' does not exist in the registry.": 2,
+   "Conditionally required attribute 'gen_ai.prompt.name' is not present.": 1,
+   "Attribute 'gen_ai.request.stream' is not stable; stability = development.": 2,
+   "Recommended attribute 'gen_ai.request.presence_penalty' is not present.": 1,
+   "Recommended attribute 'gen_ai.request.previous_response.id' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.audio.input_tokens' is not present.": 1,
+   "Conditionally required attribute 'gen_ai.prompt.version' is not present.": 1,
+   "Opt-in attribute 'gen_ai.tool.definitions' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.cache_read.input_tokens' is not present.": 1,
+   "Conditionally required attribute 'gen_ai.request.choice.count' is not present.": 1,
+   "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.": 2,
+   "Conditionally required attribute 'gen_ai.conversation.id' is not present.": 1,
+   "Event 'gen_ai.client.inference.operation.details' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.input.messages' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.request.model' is not stable; stability = development.": 2,
+   "Recommended attribute 'gen_ai.usage.cache_write.input_tokens' is not present.": 1,
+   "Conditionally required attribute 'gen_ai.request.top_k' is not present.": 1,
+   "Attribute 'gen_ai.request.max_tokens' is not stable; stability = development.": 2,
+   "Conditionally required attribute 'gen_ai.output.type' is not present.": 1,
+   "Opt-in attribute 'gen_ai.system_instructions_ref' is not present.": 1,
+   "Recommended attribute 'gen_ai.conversation.compacted' is not present.": 1,
+   "Opt-in attribute 'gen_ai.input.messages_ref' is not present.": 1,
+   "Attribute 'gen_ai.response.time_to_first_chunk' is not stable; stability = development.": 2,
+   "Recommended attribute 'gen_ai.request.top_p' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.image.output_tokens' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.audio.cache_read.input_tokens' is not present.": 1,
+   "Conditionally required attribute 'error.type' is not present.": 1,
+   "Recommended attribute 'gen_ai.request.frequency_penalty' is not present.": 1,
+   "Opt-in attribute 'gen_ai.system_instructions' is not present.": 1,
+   "Recommended attribute 'gen_ai.request.reasoning.level' is not present.": 1,
+   "Opt-in attribute 'gen_ai.tool.definitions_ref' is not present.": 1,
+   "Recommended attribute 'gen_ai.usage.image.cache_read.input_tokens' is not present.": 1,
+   "Opt-in attribute 'gen_ai.prompt.variables' is not present.": 1,
+   "Attribute 'gen_ai.operation.name' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.response.id' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.": 2,
+   "Recommended attribute 'gen_ai.usage.image.input_tokens' is not present.": 1,
+   "Attribute 'gen_ai.response.model' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.request.temperature' is not stable; stability = development.": 2
+  },
+  "seen_registry_attributes": {
+   "gen_ai.response.finish_reasons": 2,
+   "gen_ai.tool.definitions_ref": 0,
+   "gen_ai.input.messages": 2,
+   "gen_ai.usage.text.output_tokens": 0,
+   "gen_ai.evaluation.score.value": 0,
+   "mcp.protocol.version": 0,
+   "gen_ai.prompt.version": 0,
+   "network.protocol.name": 0,
+   "mcp.resource.uri": 0,
+   "gen_ai.tool.call.arguments": 0,
+   "a2a.protocol.version": 0,
+   "gen_ai.usage.input_tokens": 2,
+   "openai.response.system_fingerprint": 0,
+   "gen_ai.retrieval.top_k": 0,
+   "gen_ai.skill.description": 0,
+   "aws.bedrock.guardrail.id": 0,
+   "gen_ai.tool.definitions": 0,
+   "gen_ai.skill.source.uri": 0,
+   "gen_ai.provider.name": 2,
+   "gen_ai.evaluation.name": 0,
+   "server.address": 2,
+   "mcp.method.name": 0,
+   "a2a.message.reference_task_ids": 0,
+   "gen_ai.usage.text.cache_read.input_tokens": 0,
+   "gen_ai.request.max_tokens": 2,
+   "gen_ai.tool.description": 0,
+   "gen_ai.realtime_session.id": 0,
+   "mcp.session.id": 0,
+   "openai.api.type": 0,
+   "a2a.method.name": 0,
+   "gen_ai.system_instructions_ref": 0,
+   "a2a.tenant": 0,
+   "gen_ai.main_agent.description": 0,
+   "gen_ai.retrieval.query.text": 0,
+   "network.protocol.version": 0,
+   "gen_ai.request.stream": 2,
+   "gen_ai.tool.type": 0,
+   "gen_ai.usage.image.output_tokens": 0,
+   "gen_ai.request.model": 2,
+   "gen_ai.response.status": 0,
+   "gen_ai.request.frequency_penalty": 0,
+   "exception.stacktrace": 0,
+   "gen_ai.request.temperature": 2,
+   "gen_ai.usage.image.input_tokens": 0,
+   "a2a.message.id": 0,
+   "gen_ai.memory.records": 0,
+   "server.port": 2,
+   "gen_ai.token.modality": 0,
+   "openai.response.service_tier": 0,
+   "gen_ai.response.id": 2,
+   "gen_ai.memory.record.count": 0,
+   "gen_ai.agent.version": 0,
+   "gen_ai.request.encoding_formats": 0,
+   "gen_ai.transfer.mode": 0,
+   "gen_ai.usage.text.input_tokens": 0,
+   "gen_ai.operation.name": 2,
+   "gen_ai.memory.query.text": 0,
+   "gen_ai.conversation.id": 0,
+   "gen_ai.usage.output_tokens": 2,
+   "gen_ai.agent.name": 0,
+   "aws.bedrock.knowledge_base.id": 0,
+   "gen_ai.response.model": 2,
+   "gen_ai.embeddings.dimension.count": 0,
+   "gen_ai.retrieval.documents": 0,
+   "gen_ai.output.type": 0,
+   "gen_ai.memory.record.id": 0,
+   "gen_ai.usage.audio.cache_read.input_tokens": 0,
+   "gen_ai.prompt.variables": 0,
+   "gen_ai.request.stop_sequences": 0,
+   "gen_ai.response.time_to_first_chunk": 2,
+   "a2a.task.id": 0,
+   "gen_ai.main_agent.name": 0,
+   "gen_ai.skill.resource.name": 0,
+   "gen_ai.request.top_k": 0,
+   "gen_ai.evaluation.score.label": 0,
+   "gen_ai.tool.call.result": 0,
+   "a2a.task.state": 0,
+   "client.address": 0,
+   "gen_ai.tool.call.id": 0,
+   "openai.request.service_tier": 0,
+   "exception.type": 0,
+   "gen_ai.main_agent.id": 0,
+   "gen_ai.usage.image.cache_read.input_tokens": 0,
+   "gen_ai.usage.reasoning.output_tokens": 0,
+   "gen_ai.agent.id": 0,
+   "gen_ai.output.messages": 2,
+   "gen_ai.request.choice.count": 0,
+   "error.type": 0,
+   "gen_ai.tool.name": 0,
+   "gen_ai.input.messages_ref": 0,
+   "jsonrpc.protocol.version": 0,
+   "gen_ai.memory.store.id": 0,
+   "gen_ai.usage.audio.output_tokens": 0,
+   "gen_ai.agent.description": 0,
+   "rpc.status_code": 0,
+   "gen_ai.request.top_p": 0,
+   "gen_ai.data_source.id": 0,
+   "client.port": 0,
+   "gen_ai.transfer.target.name": 0,
+   "network.transport": 0,
+   "gen_ai.skill.name": 0,
+   "exception.message": 0,
+   "gen_ai.request.previous_response.id": 0,
+   "jsonrpc.request.id": 0,
+   "gen_ai.usage.cache_read.input_tokens": 0,
+   "gen_ai.output.messages_ref": 0,
+   "gen_ai.request.presence_penalty": 0,
+   "gen_ai.prompt.name": 0,
+   "gen_ai.evaluation.explanation": 0,
+   "gen_ai.request.stream_cursor": 0,
+   "gen_ai.conversation.compacted": 0,
+   "gen_ai.system_instructions": 0,
+   "gen_ai.usage.audio.input_tokens": 0,
+   "gen_ai.usage.cache_write.input_tokens": 0,
+   "gen_ai.request.seed": 0,
+   "gen_ai.request.reasoning.level": 0
+  },
+  "seen_non_registry_attributes": {
+   "service.instance.id": 2,
+   "telemetry.sdk.version": 2,
+   "service.name": 2,
+   "gen_ai.response.service_tier": 2,
+   "telemetry.sdk.language": 2,
+   "telemetry.sdk.name": 2
+  },
+  "seen_registry_metrics": {
+   "gen_ai.client.inference.time_to_first_chunk": 0,
+   "gen_ai.client.embeddings.operation.input_tokens": 0,
+   "gen_ai.client.inference.operation.output_tokens": 0,
+   "mcp.server.session.duration": 0,
+   "gen_ai.client.inference.duration": 0,
+   "gen_ai.client.inference.operation.input_tokens": 0,
+   "gen_ai.client.invoke_agent.duration": 0,
+   "gen_ai.client.inference.usage.cache_read.input_tokens": 0,
+   "gen_ai.client.inference.usage.reasoning.output_tokens": 0,
+   "gen_ai.invoke_agent.duration": 0,
+   "gen_ai.client.operation.duration": 0,
+   "gen_ai.invoke_agent.inference_calls": 0,
+   "gen_ai.client.inference.time_per_output_chunk": 0,
+   "gen_ai.server.time_to_first_token": 0,
+   "mcp.client.operation.duration": 0,
+   "gen_ai.server.time_per_output_token": 0,
+   "mcp.client.session.duration": 0,
+   "gen_ai.execute_tool.duration": 0,
+   "gen_ai.invoke_agent.tool_calls": 0,
+   "gen_ai.client.embeddings.duration": 0,
+   "gen_ai.client.inference.usage.output_tokens": 0,
+   "gen_ai.client.inference.usage.input_tokens": 0,
+   "gen_ai.client.inference.usage.cache_write.input_tokens": 0,
+   "gen_ai.server.request.duration": 0,
+   "gen_ai.retrieval.duration": 0,
+   "mcp.server.operation.duration": 0
+  },
+  "seen_non_registry_metrics": {},
+  "seen_registry_events": {
+   "gen_ai.client.inference.exception": 0,
+   "gen_ai.client.embeddings.exception": 0,
+   "gen_ai.client.invoke_agent.exception": 0,
+   "gen_ai.client.realtime_session.started": 0,
+   "gen_ai.client.operation.exception": 0,
+   "gen_ai.evaluation.result": 0,
+   "gen_ai.execute_tool.exception": 0,
+   "gen_ai.client.inference.operation.details": 1,
+   "gen_ai.client.realtime_session.ended": 0,
+   "gen_ai.invoke_agent.exception": 0,
+   "gen_ai.client.fetch_response.exception": 0
+  },
+  "seen_non_registry_events": {},
+  "registry_coverage": 0.11111111,
+  "matchers": []
+ }
+}

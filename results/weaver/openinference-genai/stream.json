@@ -1,0 +1,1062 @@
+{
+ "samples": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "name": "telemetry.sdk.language",
+      "value": "python",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.name",
+      "value": "opentelemetry",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.version",
+      "value": "1.46.2",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.instance.id",
+      "value": "ee447df0-08e2-4e11-9db1-32b89481d662",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.name",
+      "value": "tracing-bench",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     }
+    ],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "instrumentation_scope": {
+    "name": "openinference.instrumentation.openai",
+    "version": "0.1.81",
+    "schema_url": null,
+    "attributes": [],
+    "dropped_attributes_count": 0,
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "span": {
+    "name": "ChatCompletion",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "server.address",
+      "value": "127.0.0.1",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "server.port",
+      "value": 8099,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "{\"model\": \"gpt-4o-mini\", \"stream\": true, \"messages\": [{\"role\": \"system\", \"content\": \"You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]\"}, {\"role\": \"user\", \"content\": \"What is the weather in Lisbon today? [USER-MARK-3F]\"}], \"max_tokens\": 64, \"stream_options\": {\"include_usage\": true}, \"temperature\": 0.2}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "{\"choices\": [{\"message\": {\"content\": \"This is a mock streamed response.\", \"role\": \"assistant\"}, \"index\": 0, \"finish_reason\": \"stop\"}], \"id\": \"chatcmpl-mock-stream-001\", \"created\": 1700000000, \"model\": \"gpt-4o-mini\", \"object\": \"chat.completion.chunk\", \"service_tier\": \"default\", \"usage\": {\"completion_tokens\": 6, \"prompt_tokens\": 25, \"total_tokens\": 31}}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.mime_type"
+         },
+         "message": "Attribute 'output.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.invocation_parameters",
+      "value": "{\"model\": \"gpt-4o-mini\", \"stream\": true, \"max_tokens\": 64, \"stream_options\": {\"include_usage\": true}, \"temperature\": 0.2}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.invocation_parameters"
+         },
+         "message": "Attribute 'llm.invocation_parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.0.message.role",
+      "value": "system",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.0.message.content",
+      "value": "You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.0.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.0.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.role",
+      "value": "user",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.content",
+      "value": "What is the weather in Lisbon today? [USER-MARK-3F]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.total",
+      "value": 31,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.total"
+         },
+         "message": "Attribute 'llm.token_count.total' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt"
+         },
+         "message": "Attribute 'llm.token_count.prompt' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion",
+      "value": 6,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion"
+         },
+         "message": "Attribute 'llm.token_count.completion' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.content",
+      "value": "This is a mock streamed response.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.content"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.finish_reason",
+      "value": "stop",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.finish_reason"
+         },
+         "message": "Attribute 'llm.finish_reason' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.system",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.system"
+         },
+         "message": "Attribute 'llm.system' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.model_name",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.model_name"
+         },
+         "message": "Attribute 'llm.model_name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "LLM",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.temperature",
+      "value": 0.2,
+      "type": "double",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.temperature",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.temperature' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.max_tokens",
+      "value": 64,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.max_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.max_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.stream",
+      "value": true,
+      "type": "boolean",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.stream",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.stream' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 6,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": "[{\"role\": \"system\", \"parts\": [{\"type\": \"text\", \"content\": \"You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]\"}]}, {\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"What is the weather in Lisbon today? [USER-MARK-3F]\"}]}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"This is a mock streamed response.\"}], \"finish_reason\": \"stop\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "stop"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "chatcmpl-mock-stream-001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "ChatCompletion"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [
+     {
+      "name": "First Token Stream Event",
+      "attributes": [],
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      },
+      "timestamp": "2026-12-21T10:12:47.785485+00:00"
+     }
+    ],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "chat gpt-4o-mini",
+        "keyed_attr": "gen_ai.request.model",
+        "operation": "chat"
+       },
+       "message": "chat span name should be 'chat gpt-4o-mini', got 'ChatCompletion'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "ChatCompletion"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'ChatCompletion' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "ChatCompletion"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "6d18d90a1dd5b45bc50ef30d29a131c5",
+    "span_id": "ebcc1246f59b19f2",
+    "start_time": "2026-12-21T10:12:47.773473+00:00",
+    "end_time": "2026-12-21T10:12:47.786476+00:00"
+   }
+  }
+ ],
+ "statistics": {
+  "total_entities": 42,
+  "total_entities_by_type": {
+   "resource": 1,
+   "instrumentation_scope": 1,
+   "span": 1,
+   "span_event": 1,
+   "attribute": 38
+  },
+  "total_advisories": 33,
+  "advice_level_counts": {
+   "violation": 20,
+   "improvement": 13
+  },
+  "highest_advice_level_counts": {
+   "violation": 19,
+   "improvement": 13
+  },
+  "no_advice_count": 10,
+  "advice_type_counts": {
+   "missing_attribute": 18,
+   "not_stable": 13,
+   "genai_span_name_format": 1,
+   "span_status_ok_set_by_instrumentation": 1
+  },
+  "advice_message_counts": {
+   "Attribute 'input.value' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.content' does not exist in the registry.": 1,
+   "Attribute 'llm.model_name' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.request.model' is not stable; stability = development.": 1,
+   "Attribute 'llm.token_count.prompt' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.input.messages' is not stable; stability = development.": 1,
+   "Attribute 'llm.input_messages.0.message.role' does not exist in the registry.": 1,
+   "Attribute 'output.mime_type' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.request.stream' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.request.temperature' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.provider.name' is not stable; stability = development.": 1,
+   "Attribute 'llm.input_messages.0.message.content' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.operation.name' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.response.model' is not stable; stability = development.": 1,
+   "Attribute 'openinference.span.kind' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.request.max_tokens' is not stable; stability = development.": 1,
+   "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.": 1,
+   "Attribute 'llm.finish_reason' does not exist in the registry.": 1,
+   "Attribute 'llm.token_count.completion' does not exist in the registry.": 1,
+   "Attribute 'llm.token_count.total' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.": 1,
+   "chat span name should be 'chat gpt-4o-mini', got 'ChatCompletion'": 1,
+   "Span 'ChatCompletion' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'output.value' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.response.id' is not stable; stability = development.": 1,
+   "Attribute 'input.mime_type' does not exist in the registry.": 1,
+   "Attribute 'llm.invocation_parameters' does not exist in the registry.": 1,
+   "Attribute 'llm.system' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.output.messages' is not stable; stability = development.": 1,
+   "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.": 1
+  },
+  "seen_registry_attributes": {
+   "gen_ai.usage.audio.cache_read.input_tokens": 0,
+   "gen_ai.tool.call.id": 0,
+   "gen_ai.response.status": 0,
+   "gen_ai.retrieval.documents": 0,
+   "gen_ai.input.messages_ref": 0,
+   "gen_ai.request.presence_penalty": 0,
+   "gen_ai.memory.query.text": 0,
+   "gen_ai.skill.name": 0,
+   "network.protocol.version": 0,
+   "gen_ai.agent.version": 0,
+   "gen_ai.request.reasoning.level": 0,
+   "gen_ai.response.id": 1,
+   "gen_ai.usage.image.output_tokens": 0,
+   "jsonrpc.protocol.version": 0,
+   "gen_ai.prompt.version": 0,
+   "gen_ai.request.top_p": 0,
+   "gen_ai.memory.record.id": 0,
+   "gen_ai.output.messages_ref": 0,
+   "gen_ai.request.top_k": 0,
+   "gen_ai.usage.image.input_tokens": 0,
+   "gen_ai.tool.name": 0,
+   "gen_ai.memory.records": 0,
+   "openai.response.service_tier": 0,
+   "error.type": 0,
+   "gen_ai.operation.name": 1,
+   "gen_ai.skill.description": 0,
+   "a2a.protocol.version": 0,
+   "exception.type": 0,
+   "gen_ai.response.finish_reasons": 1,
+   "server.address": 1,
+   "gen_ai.transfer.target.name": 0,
+   "openai.api.type": 0,
+   "a2a.tenant": 0,
+   "gen_ai.usage.cache_write.input_tokens": 0,
+   "gen_ai.request.seed": 0,
+   "gen_ai.transfer.mode": 0,
+   "gen_ai.system_instructions_ref": 0,
+   "gen_ai.main_agent.id": 0,
+   "gen_ai.input.messages": 1,
+   "gen_ai.evaluation.score.label": 0,
+   "gen_ai.request.stream_cursor": 0,
+   "server.port": 1,
+   "gen_ai.tool.definitions_ref": 0,
+   "gen_ai.agent.description": 0,
+   "mcp.session.id": 0,
+   "gen_ai.conversation.id": 0,
+   "gen_ai.response.time_to_first_chunk": 0,
+   "gen_ai.tool.description": 0,
+   "gen_ai.usage.reasoning.output_tokens": 0,
+   "a2a.method.name": 0,
+   "gen_ai.system_instructions": 0,
+   "mcp.method.name": 0,
+   "gen_ai.usage.text.input_tokens": 0,
+   "gen_ai.request.previous_response.id": 0,
+   "gen_ai.main_agent.name": 0,
+   "gen_ai.memory.record.count": 0,
+   "gen_ai.request.frequency_penalty": 0,
+   "gen_ai.request.stop_sequences": 0,
+   "gen_ai.tool.type": 0,
+   "exception.stacktrace": 0,
+   "gen_ai.evaluation.name": 0,
+   "gen_ai.usage.input_tokens": 1,
+   "aws.bedrock.knowledge_base.id": 0,
+   "gen_ai.usage.image.cache_read.input_tokens": 0,
+   "a2a.task.id": 0,
+   "gen_ai.evaluation.score.value": 0,
+   "gen_ai.realtime_session.id": 0,
+   "gen_ai.tool.call.arguments": 0,
+   "gen_ai.tool.call.result": 0,
+   "gen_ai.usage.text.cache_read.input_tokens": 0,
+   "jsonrpc.request.id": 0,
+   "gen_ai.memory.store.id": 0,
+   "network.protocol.name": 0,
+   "gen_ai.skill.resource.name": 0,
+   "gen_ai.tool.definitions": 0,
+   "gen_ai.retrieval.query.text": 0,
+   "aws.bedrock.guardrail.id": 0,
+   "gen_ai.request.max_tokens": 1,
+   "gen_ai.skill.source.uri": 0,
+   "gen_ai.usage.text.output_tokens": 0,
+   "mcp.protocol.version": 0,
+   "a2a.message.reference_task_ids": 0,
+   "gen_ai.data_source.id": 0,
+   "gen_ai.retrieval.top_k": 0,
+   "gen_ai.prompt.variables": 0,
+   "client.address": 0,
+   "mcp.resource.uri": 0,
+   "gen_ai.conversation.compacted": 0,
+   "gen_ai.request.model": 1,
+   "gen_ai.output.type": 0,
+   "gen_ai.usage.audio.input_tokens": 0,
+   "gen_ai.usage.output_tokens": 1,
+   "gen_ai.provider.name": 1,
+   "gen_ai.embeddings.dimension.count": 0,
+   "gen_ai.token.modality": 0,
+   "openai.request.service_tier": 0,
+   "gen_ai.main_agent.description": 0,
+   "gen_ai.prompt.name": 0,
+   "a2a.message.id": 0,
+   "openai.response.system_fingerprint": 0,
+   "gen_ai.request.stream": 1,
+   "gen_ai.evaluation.explanation": 0,
+   "client.port": 0,
+   "gen_ai.request.choice.count": 0,
+   "network.transport": 0,
+   "exception.message": 0,
+   "gen_ai.agent.id": 0,
+   "gen_ai.request.temperature": 1,
+   "gen_ai.usage.audio.output_tokens": 0,
+   "gen_ai.response.model": 1,
+   "a2a.task.state": 0,
+   "rpc.status_code": 0,
+   "gen_ai.request.encoding_formats": 0,
+   "gen_ai.usage.cache_read.input_tokens": 0,
+   "gen_ai.output.messages": 1,
+   "gen_ai.agent.name": 0
+  },
+  "seen_non_registry_attributes": {
+   "llm.model_name": 1,
+   "llm.invocation_parameters": 1,
+   "llm.output_messages.0.message.role": 1,
+   "output.value": 1,
+   "input.mime_type": 1,
+   "service.instance.id": 1,
+   "llm.output_messages.0.message.content": 1,
+   "service.name": 1,
+   "llm.input_messages.0.message.content": 1,
+   "llm.token_count.total": 1,
+   "llm.input_messages.0.message.role": 1,
+   "llm.input_messages.1.message.content": 1,
+   "telemetry.sdk.name": 1,
+   "input.value": 1,
+   "telemetry.sdk.version": 1,
+   "output.mime_type": 1,
+   "llm.input_messages.1.message.role": 1,
+   "llm.token_count.prompt": 1,
+   "llm.finish_reason": 1,
+   "llm.system": 1,
+   "openinference.span.kind": 1,
+   "telemetry.sdk.language": 1,
+   "llm.token_count.completion": 1
+  },
+  "seen_registry_metrics": {
+   "gen_ai.execute_tool.duration": 0,
+   "gen_ai.retrieval.duration": 0,
+   "gen_ai.client.inference.time_to_first_chunk": 0,
+   "gen_ai.server.request.duration": 0,
+   "mcp.server.session.duration": 0,
+   "gen_ai.client.inference.duration": 0,
+   "gen_ai.client.inference.usage.input_tokens": 0,
+   "gen_ai.client.operation.duration": 0,
+   "gen_ai.client.inference.usage.reasoning.output_tokens": 0,
+   "gen_ai.client.inference.operation.input_tokens": 0,
+   "gen_ai.client.embeddings.operation.input_tokens": 0,
+   "gen_ai.invoke_agent.duration": 0,
+   "gen_ai.client.inference.usage.output_tokens": 0,
+   "mcp.client.operation.duration": 0,
+   "gen_ai.invoke_agent.tool_calls": 0,
+   "mcp.client.session.duration": 0,
+   "mcp.server.operation.duration": 0,
+   "gen_ai.client.inference.time_per_output_chunk": 0,
+   "gen_ai.client.inference.usage.cache_write.input_tokens": 0,
+   "gen_ai.invoke_agent.inference_calls": 0,
+   "gen_ai.server.time_per_output_token": 0,
+   "gen_ai.client.inference.usage.cache_read.input_tokens": 0,
+   "gen_ai.server.time_to_first_token": 0,
+   "gen_ai.client.invoke_agent.duration": 0,
+   "gen_ai.client.embeddings.duration": 0,
+   "gen_ai.client.inference.operation.output_tokens": 0
+  },
+  "seen_non_registry_metrics": {},
+  "seen_registry_events": {
+   "gen_ai.invoke_agent.exception": 0,
+   "gen_ai.client.realtime_session.ended": 0,
+   "gen_ai.client.inference.operation.details": 0,
+   "gen_ai.client.fetch_response.exception": 0,
+   "gen_ai.evaluation.result": 0,
+   "gen_ai.client.invoke_agent.exception": 0,
+   "gen_ai.client.inference.exception": 0,
+   "gen_ai.client.embeddings.exception": 0,
+   "gen_ai.client.operation.exception": 0,
+   "gen_ai.client.realtime_session.started": 0,
+   "gen_ai.execute_tool.exception": 0
+  },
+  "seen_non_registry_events": {},
+  "registry_coverage": 0.09803922,
+  "matchers": []
+ }
+}

@@ -1,0 +1,2124 @@
+{
+ "samples": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "name": "telemetry.sdk.language",
+      "value": "python",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.name",
+      "value": "opentelemetry",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.version",
+      "value": "1.46.2",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.instance.id",
+      "value": "4b878345-5e3d-431d-8432-473f64c983f3",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.name",
+      "value": "tracing-bench",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     }
+    ],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "instrumentation_scope": {
+    "name": "opentelemetry.instrumentation.openai_agents",
+    "version": "0.64.1",
+    "schema_url": null,
+    "attributes": [],
+    "dropped_attributes_count": 0,
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "span": {
+    "name": "openai.response",
+    "kind": "client",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Why was I charged twice on invoice INV-77? [USER-MARK-3F]\"}]}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.definitions",
+      "value": "[{\"type\": \"function\", \"function\": {\"name\": \"transfer_to_billing_agent\", \"description\": \"Handoff to the billing_agent agent to handle the request. \", \"parameters\": {\"additionalProperties\": false, \"properties\": {}, \"required\": [], \"type\": \"object\"}}}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.definitions",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        },
+        {
+         "type": "PolicyFinding",
+         "id": "genai_content_schema",
+         "context": {
+          "attribute": "gen_ai.tool.definitions",
+          "errors": "{\"function\":{\"description\":\"Handoff to the billing_agent agent to handle the request. \",\"name\":\"transfer_to_billing_agent\",\"parameters\":{\"additionalProperties\":false,\"properties\":{},\"required\":[],\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' value does not conform to the GenAI schema: {\"function\":{\"description\":\"Handoff to the billing_agent agent to handle the request. \",\"name\":\"transfer_to_billing_agent\",\"parameters\":{\"additionalProperties\":false,\"properties\":{},\"required\":[],\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "resp-mock-7094c94876d66843",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"transfer_to_billing_agent\", \"id\": \"call_mock_001\", \"arguments\": {\"value\": \"mock-value\"}}], \"finish_reason\": \"tool_call\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "tool_call"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.total_tokens",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.usage.total_tokens"
+         },
+         "message": "Attribute 'gen_ai.usage.total_tokens' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_read.input_tokens",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_read.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.reasoning_tokens",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.usage.reasoning_tokens"
+         },
+         "message": "Attribute 'gen_ai.usage.reasoning_tokens' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "chat",
+        "keyed_attr": "gen_ai.request.model",
+        "operation": "chat"
+       },
+       "message": "chat span name should be 'chat', got 'openai.response'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "genai_expected_attribute_missing",
+       "context": {
+        "missing_attribute": "server.address",
+        "operation": "chat"
+       },
+       "message": "Span 'openai.response' (operation 'chat') is missing expected attribute 'server.address'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'openai.response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "e4667dc270dfe229",
+    "parent_span_id": "c657dae91d67cc76",
+    "start_time": "2026-12-21T10:12:36.803629+00:00",
+    "end_time": "2026-12-21T10:12:36.886750+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "triage_agent \u2192 unknown.handoff",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "traceloop.span.kind",
+      "value": "handoff",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "traceloop.span.kind"
+         },
+         "message": "Attribute 'traceloop.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "triage_agent \u2192 unknown.handoff"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "triage_agent \u2192 unknown.handoff"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "handoff",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "triage_agent \u2192 unknown.handoff"
+        },
+        {
+         "type": "PolicyFinding",
+         "id": "undefined_enum_variant",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "attribute_value": "handoff"
+         },
+         "message": "Enum attribute 'gen_ai.operation.name' has value 'handoff' which is not documented.",
+         "level": "information",
+         "signal_type": "span",
+         "signal_name": "triage_agent \u2192 unknown.handoff"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.handoff.from_agent",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.handoff.from_agent"
+         },
+         "message": "Attribute 'gen_ai.handoff.from_agent' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "triage_agent \u2192 unknown.handoff"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.agent.name",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.agent.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.agent.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "triage_agent \u2192 unknown.handoff"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_operation_name_unknown",
+       "context": {
+        "operation": "handoff"
+       },
+       "message": "Span 'triage_agent \u2192 unknown.handoff' has gen_ai.operation.name='handoff' which is not a documented enum value",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "triage_agent \u2192 unknown.handoff"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'triage_agent \u2192 unknown.handoff' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "triage_agent \u2192 unknown.handoff"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "7e5c1298c6354589",
+    "parent_span_id": "c657dae91d67cc76",
+    "start_time": "2026-12-21T10:12:36.887591+00:00",
+    "end_time": "2026-12-21T10:12:36.887749+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "triage_agent.agent",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "traceloop.span.kind",
+      "value": "agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "traceloop.span.kind"
+         },
+         "message": "Attribute 'traceloop.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "triage_agent.agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.agent.name",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.agent.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.agent.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "triage_agent.agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "triage_agent.agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "invoke_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "triage_agent.agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "invoke_agent triage_agent",
+        "keyed_attr": "gen_ai.agent.name",
+        "operation": "invoke_agent"
+       },
+       "message": "invoke_agent span name should be 'invoke_agent triage_agent', got 'triage_agent.agent'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "triage_agent.agent"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'triage_agent.agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "triage_agent.agent"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "c657dae91d67cc76",
+    "parent_span_id": "dd38cd7d186df4f8",
+    "start_time": "2026-12-21T10:12:36.802125+00:00",
+    "end_time": "2026-12-21T10:12:36.887826+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "openai.response",
+    "kind": "client",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Why was I charged twice on invoice INV-77? [USER-MARK-3F]\"}]}, {\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"transfer_to_billing_agent\", \"id\": \"fc_mock_001\", \"arguments\": {\"value\": \"mock-value\"}}]}, {\"role\": \"tool\", \"parts\": [{\"type\": \"tool_call_response\", \"id\": \"call_mock_001\", \"response\": \"{\\\"assistant\\\": \\\"billing_agent\\\"}\"}]}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.definitions",
+      "value": "[{\"type\": \"function\", \"function\": {\"name\": \"lookup_invoice\", \"description\": \"Look up an invoice by its id.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"invoice_id\": {\"title\": \"Invoice Id\", \"type\": \"string\"}}, \"required\": [\"invoice_id\"], \"title\": \"lookup_invoice_args\", \"type\": \"object\"}}}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.definitions",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        },
+        {
+         "type": "PolicyFinding",
+         "id": "genai_content_schema",
+         "context": {
+          "attribute": "gen_ai.tool.definitions",
+          "errors": "{\"function\":{\"description\":\"Look up an invoice by its id.\",\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' value does not conform to the GenAI schema: {\"function\":{\"description\":\"Look up an invoice by its id.\",\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "resp-mock-22c62ea5aa612d98",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"lookup_invoice\", \"id\": \"call_mock_002\", \"arguments\": {\"invoice_id\": \"mock-invoice_id\"}}], \"finish_reason\": \"tool_call\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "tool_call"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.total_tokens",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.usage.total_tokens"
+         },
+         "message": "Attribute 'gen_ai.usage.total_tokens' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_read.input_tokens",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_read.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.reasoning_tokens",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.usage.reasoning_tokens"
+         },
+         "message": "Attribute 'gen_ai.usage.reasoning_tokens' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "chat",
+        "keyed_attr": "gen_ai.request.model",
+        "operation": "chat"
+       },
+       "message": "chat span name should be 'chat', got 'openai.response'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "genai_expected_attribute_missing",
+       "context": {
+        "missing_attribute": "server.address",
+        "operation": "chat"
+       },
+       "message": "Span 'openai.response' (operation 'chat') is missing expected attribute 'server.address'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'openai.response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "dbca1c619c5be05e",
+    "parent_span_id": "1ab7b3622d13d16a",
+    "start_time": "2026-12-21T10:12:36.888404+00:00",
+    "end_time": "2026-12-21T10:12:36.890263+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "lookup_invoice.tool",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "traceloop.span.kind",
+      "value": "tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "traceloop.span.kind"
+         },
+         "message": "Attribute 'traceloop.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.tool.name",
+      "value": "lookup_invoice",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.type",
+      "value": "function",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.type",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.type' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "execute_tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.call.arguments",
+      "value": "{\"invoice_id\": \"mock-invoice_id\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.call.arguments",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.call.arguments' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.call.result",
+      "value": "Invoice mock-invoice_id: 42.00 EUR, paid [TOOL-MARK-9K]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.call.result",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.call.result' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice.tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "execute_tool lookup_invoice",
+        "keyed_attr": "gen_ai.tool.name",
+        "operation": "execute_tool"
+       },
+       "message": "execute_tool span name should be 'execute_tool lookup_invoice', got 'lookup_invoice.tool'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "lookup_invoice.tool"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'lookup_invoice.tool' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "lookup_invoice.tool"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "302b343dc2aecc38",
+    "parent_span_id": "1ab7b3622d13d16a",
+    "start_time": "2026-12-21T10:12:36.890874+00:00",
+    "end_time": "2026-12-21T10:12:36.891464+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "openai.response",
+    "kind": "client",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": "[{\"role\": \"system\", \"parts\": [{\"type\": \"text\", \"content\": \"You answer billing questions. [SYS-MARK-7Q]\"}]}, {\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Why was I charged twice on invoice INV-77? [USER-MARK-3F]\"}]}, {\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"transfer_to_billing_agent\", \"id\": \"fc_mock_001\", \"arguments\": {\"value\": \"mock-value\"}}]}, {\"role\": \"tool\", \"parts\": [{\"type\": \"tool_call_response\", \"id\": \"call_mock_001\", \"response\": \"{\\\"assistant\\\": \\\"billing_agent\\\"}\"}]}, {\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"lookup_invoice\", \"id\": \"fc_mock_002\", \"arguments\": {\"invoice_id\": \"mock-invoice_id\"}}]}, {\"role\": \"tool\", \"parts\": [{\"type\": \"tool_call_response\", \"id\": \"call_mock_002\", \"response\": \"Invoice mock-invoice_id: 42.00 EUR, paid [TOOL-MARK-9K]\"}]}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.definitions",
+      "value": "[{\"type\": \"function\", \"function\": {\"name\": \"lookup_invoice\", \"description\": \"Look up an invoice by its id.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"invoice_id\": {\"title\": \"Invoice Id\", \"type\": \"string\"}}, \"required\": [\"invoice_id\"], \"title\": \"lookup_invoice_args\", \"type\": \"object\"}}}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.definitions",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        },
+        {
+         "type": "PolicyFinding",
+         "id": "genai_content_schema",
+         "context": {
+          "attribute": "gen_ai.tool.definitions",
+          "errors": "{\"function\":{\"description\":\"Look up an invoice by its id.\",\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' value does not conform to the GenAI schema: {\"function\":{\"description\":\"Look up an invoice by its id.\",\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "resp-mock-e712793a8d1ab853",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"This is a response from the mock server.\"}], \"finish_reason\": \"stop\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "stop"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.total_tokens",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.usage.total_tokens"
+         },
+         "message": "Attribute 'gen_ai.usage.total_tokens' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_read.input_tokens",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_read.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.reasoning_tokens",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "gen_ai.usage.reasoning_tokens"
+         },
+         "message": "Attribute 'gen_ai.usage.reasoning_tokens' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "openai.response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "chat",
+        "keyed_attr": "gen_ai.request.model",
+        "operation": "chat"
+       },
+       "message": "chat span name should be 'chat', got 'openai.response'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "genai_expected_attribute_missing",
+       "context": {
+        "missing_attribute": "server.address",
+        "operation": "chat"
+       },
+       "message": "Span 'openai.response' (operation 'chat') is missing expected attribute 'server.address'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'openai.response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "openai.response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "ac9348cf1f72b684",
+    "parent_span_id": "1ab7b3622d13d16a",
+    "start_time": "2026-12-21T10:12:36.891986+00:00",
+    "end_time": "2026-12-21T10:12:36.909713+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "billing_agent.agent",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "traceloop.span.kind",
+      "value": "agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "traceloop.span.kind"
+         },
+         "message": "Attribute 'traceloop.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "billing_agent.agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.agent.name",
+      "value": "billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.agent.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.agent.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "billing_agent.agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "billing_agent.agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "invoke_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "billing_agent.agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "invoke_agent billing_agent",
+        "keyed_attr": "gen_ai.agent.name",
+        "operation": "invoke_agent"
+       },
+       "message": "invoke_agent span name should be 'invoke_agent billing_agent', got 'billing_agent.agent'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "billing_agent.agent"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'billing_agent.agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "billing_agent.agent"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "1ab7b3622d13d16a",
+    "parent_span_id": "dd38cd7d186df4f8",
+    "start_time": "2026-12-21T10:12:36.887887+00:00",
+    "end_time": "2026-12-21T10:12:36.910504+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "Agent Workflow",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "traceloop.span.kind",
+      "value": "workflow",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "traceloop.span.kind"
+         },
+         "message": "Attribute 'traceloop.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "Agent Workflow"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "Agent Workflow"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "traceloop.workflow.name",
+      "value": "Agent Workflow",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "traceloop.workflow.name"
+         },
+         "message": "Attribute 'traceloop.workflow.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "Agent Workflow"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'Agent Workflow' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "Agent Workflow"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "7e126af38271026789cc900cc4f19565",
+    "span_id": "dd38cd7d186df4f8",
+    "start_time": "2026-12-21T10:12:36.801774+00:00",
+    "end_time": "2026-12-21T10:12:36.910534+00:00"
+   }
+  }
+ ],
+ "statistics": {
+  "total_entities": 77,
+  "total_entities_by_type": {
+   "span": 8,
+   "resource": 1,
+   "attribute": 67,
+   "instrumentation_scope": 1
+  },
+  "total_advisories": 84,
+  "advice_level_counts": {
+   "violation": 34,
+   "information": 1,
+   "improvement": 49
+  },
+  "highest_advice_level_counts": {
+   "violation": 24,
+   "improvement": 46
+  },
+  "no_advice_count": 7,
+  "advice_type_counts": {
+   "span_status_ok_set_by_instrumentation": 8,
+   "genai_span_name_format": 6,
+   "not_stable": 49,
+   "genai_expected_attribute_missing": 3,
+   "missing_attribute": 13,
+   "undefined_enum_variant": 1,
+   "genai_content_schema": 3,
+   "genai_operation_name_unknown": 1
+  },
+  "advice_message_counts": {
+   "Span 'openai.response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 3,
+   "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.": 3,
+   "invoke_agent span name should be 'invoke_agent billing_agent', got 'billing_agent.agent'": 1,
+   "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.": 3,
+   "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.": 3,
+   "Span 'lookup_invoice.tool' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'gen_ai.tool.call.arguments' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.response.model' is not stable; stability = development.": 3,
+   "Attribute 'gen_ai.tool.name' is not stable; stability = development.": 1,
+   "Span 'billing_agent.agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'traceloop.span.kind' does not exist in the registry.": 5,
+   "execute_tool span name should be 'execute_tool lookup_invoice', got 'lookup_invoice.tool'": 1,
+   "chat span name should be 'chat', got 'openai.response'": 3,
+   "Enum attribute 'gen_ai.operation.name' has value 'handoff' which is not documented.": 1,
+   "Span 'openai.response' (operation 'chat') is missing expected attribute 'server.address'": 3,
+   "Attribute 'gen_ai.response.id' is not stable; stability = development.": 3,
+   "Span 'triage_agent \u2192 unknown.handoff' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Span 'triage_agent.agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'gen_ai.input.messages' is not stable; stability = development.": 3,
+   "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.": 3,
+   "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.": 3,
+   "Span 'triage_agent \u2192 unknown.handoff' has gen_ai.operation.name='handoff' which is not a documented enum value": 1,
+   "Attribute 'gen_ai.tool.call.result' is not stable; stability = development.": 1,
+   "Attribute 'gen_ai.output.messages' is not stable; stability = development.": 3,
+   "Attribute 'gen_ai.handoff.from_agent' does not exist in the registry.": 1,
+   "Span 'Agent Workflow' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'gen_ai.provider.name' is not stable; stability = development.": 8,
+   "Attribute 'gen_ai.operation.name' is not stable; stability = development.": 7,
+   "Attribute 'gen_ai.usage.reasoning_tokens' does not exist in the registry.": 3,
+   "Attribute 'gen_ai.agent.name' is not stable; stability = development.": 3,
+   "Attribute 'gen_ai.tool.type' is not stable; stability = development.": 1,
+   "Attribute 'traceloop.workflow.name' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.tool.definitions' value does not conform to the GenAI schema: {\"function\":{\"description\":\"Handoff to the billing_agent agent to handle the request. \",\"name\":\"transfer_to_billing_agent\",\"parameters\":{\"additionalProperties\":false,\"properties\":{},\"required\":[],\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword": 1,
+   "invoke_agent span name should be 'invoke_agent triage_agent', got 'triage_agent.agent'": 1,
+   "Attribute 'gen_ai.usage.total_tokens' does not exist in the registry.": 3,
+   "Attribute 'gen_ai.tool.definitions' value does not conform to the GenAI schema: {\"function\":{\"description\":\"Look up an invoice by its id.\",\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"}},\"type\":\"function\"} is not valid under any of the schemas listed in the 'anyOf' keyword": 2
+  },
+  "seen_registry_attributes": {
+   "gen_ai.output.type": 0,
+   "gen_ai.agent.name": 3,
+   "gen_ai.request.top_p": 0,
+   "gen_ai.response.model": 3,
+   "gen_ai.output.messages_ref": 0,
+   "gen_ai.memory.query.text": 0,
+   "gen_ai.usage.reasoning.output_tokens": 0,
+   "gen_ai.usage.cache_read.input_tokens": 3,
+   "gen_ai.provider.name": 8,
+   "gen_ai.request.stream": 0,
+   "gen_ai.request.seed": 0,
+   "gen_ai.request.stop_sequences": 0,
+   "gen_ai.input.messages_ref": 0,
+   "gen_ai.response.id": 3,
+   "gen_ai.prompt.variables": 0,
+   "gen_ai.usage.input_tokens": 3,
+   "mcp.protocol.version": 0,
+   "gen_ai.retrieval.documents": 0,
+   "gen_ai.main_agent.id": 0,
+   "gen_ai.agent.id": 0,
+   "mcp.method.name": 0,
+   "gen_ai.realtime_session.id": 0,
+   "gen_ai.skill.description": 0,
+   "gen_ai.request.encoding_formats": 0,
+   "openai.api.type": 0,
+   "a2a.task.state": 0,
+   "gen_ai.memory.store.id": 0,
+   "gen_ai.tool.call.result": 1,
+   "gen_ai.tool.definitions_ref": 0,
+   "gen_ai.prompt.name": 0,
+   "gen_ai.memory.record.id": 0,
+   "gen_ai.usage.text.output_tokens": 0,
+   "gen_ai.usage.image.cache_read.input_tokens": 0,
+   "exception.stacktrace": 0,
+   "openai.response.system_fingerprint": 0,
+   "server.port": 0,
+   "gen_ai.request.choice.count": 0,
+   "gen_ai.usage.text.cache_read.input_tokens": 0,
+   "gen_ai.skill.name": 0,
+   "network.transport": 0,
+   "gen_ai.retrieval.top_k": 0,
+   "gen_ai.request.previous_response.id": 0,
+   "gen_ai.usage.output_tokens": 3,
+   "client.port": 0,
+   "gen_ai.conversation.id": 0,
+   "gen_ai.input.messages": 3,
+   "a2a.message.id": 0,
+   "a2a.protocol.version": 0,
+   "gen_ai.response.status": 0,
+   "gen_ai.evaluation.name": 0,
+   "gen_ai.usage.audio.output_tokens": 0,
+   "gen_ai.request.model": 0,
+   "gen_ai.embeddings.dimension.count": 0,
+   "openai.response.service_tier": 0,
+   "gen_ai.memory.record.count": 0,
+   "gen_ai.request.reasoning.level": 0,
+   "openai.request.service_tier": 0,
+   "gen_ai.evaluation.score.value": 0,
+   "gen_ai.skill.resource.name": 0,
+   "gen_ai.transfer.target.name": 0,
+   "error.type": 0,
+   "network.protocol.name": 0,
+   "gen_ai.conversation.compacted": 0,
+   "a2a.message.reference_task_ids": 0,
+   "gen_ai.tool.call.id": 0,
+   "gen_ai.tool.call.arguments": 1,
+   "server.address": 0,
+   "mcp.session.id": 0,
+   "gen_ai.response.time_to_first_chunk": 0,
+   "gen_ai.operation.name": 7,
+   "rpc.status_code": 0,
+   "aws.bedrock.guardrail.id": 0,
+   "gen_ai.prompt.version": 0,
+   "gen_ai.usage.image.output_tokens": 0,
+   "gen_ai.request.top_k": 0,
+   "gen_ai.main_agent.name": 0,
+   "gen_ai.system_instructions": 0,
+   "aws.bedrock.knowledge_base.id": 0,
+   "gen_ai.usage.text.input_tokens": 0,
+   "gen_ai.request.frequency_penalty": 0,
+   "gen_ai.system_instructions_ref": 0,
+   "gen_ai.tool.type": 1,
+   "gen_ai.evaluation.explanation": 0,
+   "a2a.tenant": 0,
+   "gen_ai.usage.cache_write.input_tokens": 0,
+   "jsonrpc.request.id": 0,
+   "gen_ai.memory.records": 0,
+   "exception.message": 0,
+   "gen_ai.agent.version": 0,
+   "gen_ai.tool.description": 0,
+   "exception.type": 0,
+   "gen_ai.tool.name": 1,
+   "a2a.method.name": 0,
+   "gen_ai.data_source.id": 0,
+   "network.protocol.version": 0,
+   "gen_ai.request.presence_penalty": 0,
+   "a2a.task.id": 0,
+   "gen_ai.usage.audio.input_tokens": 0,
+   "gen_ai.agent.description": 0,
+   "gen_ai.request.max_tokens": 0,
+   "gen_ai.tool.definitions": 3,
+   "jsonrpc.protocol.version": 0,
+   "gen_ai.request.temperature": 0,
+   "gen_ai.output.messages": 3,
+   "client.address": 0,
+   "gen_ai.usage.audio.cache_read.input_tokens": 0,
+   "gen_ai.request.stream_cursor": 0,
+   "gen_ai.transfer.mode": 0,
+   "gen_ai.token.modality": 0,
+   "gen_ai.evaluation.score.label": 0,
+   "gen_ai.response.finish_reasons": 3,
+   "gen_ai.skill.source.uri": 0,
+   "gen_ai.main_agent.description": 0,
+   "gen_ai.usage.image.input_tokens": 0,
+   "mcp.resource.uri": 0,
+   "gen_ai.retrieval.query.text": 0
+  },
+  "seen_non_registry_attributes": {
+   "telemetry.sdk.name": 1,
+   "service.instance.id": 1,
+   "gen_ai.usage.total_tokens": 3,
+   "telemetry.sdk.language": 1,
+   "telemetry.sdk.version": 1,
+   "traceloop.span.kind": 5,
+   "gen_ai.handoff.from_agent": 1,
+   "gen_ai.usage.reasoning_tokens": 3,
+   "traceloop.workflow.name": 1,
+   "service.name": 1
+  },
+  "seen_registry_metrics": {
+   "mcp.client.session.duration": 0,
+   "gen_ai.invoke_agent.duration": 0,
+   "gen_ai.client.inference.usage.output_tokens": 0,
+   "gen_ai.client.inference.operation.input_tokens": 0,
+   "gen_ai.client.invoke_agent.duration": 0,
+   "gen_ai.client.embeddings.operation.input_tokens": 0,
+   "gen_ai.client.inference.usage.cache_read.input_tokens": 0,
+   "gen_ai.execute_tool.duration": 0,
+   "gen_ai.client.inference.time_to_first_chunk": 0,
+   "gen_ai.invoke_agent.inference_calls": 0,
+   "gen_ai.retrieval.duration": 0,
+   "mcp.server.operation.duration": 0,
+   "gen_ai.client.inference.usage.reasoning.output_tokens": 0,
+   "gen_ai.client.inference.time_per_output_chunk": 0,
+   "gen_ai.client.inference.usage.cache_write.input_tokens": 0,
+   "gen_ai.client.inference.usage.input_tokens": 0,
+   "gen_ai.client.operation.duration": 0,
+   "gen_ai.invoke_agent.tool_calls": 0,
+   "gen_ai.client.embeddings.duration": 0,
+   "gen_ai.server.request.duration": 0,
+   "gen_ai.client.inference.operation.output_tokens": 0,
+   "gen_ai.server.time_per_output_token": 0,
+   "gen_ai.server.time_to_first_token": 0,
+   "mcp.client.operation.duration": 0,
+   "gen_ai.client.inference.duration": 0,
+   "mcp.server.session.duration": 0
+  },
+  "seen_non_registry_metrics": {},
+  "seen_registry_events": {
+   "gen_ai.evaluation.result": 0,
+   "gen_ai.client.realtime_session.ended": 0,
+   "gen_ai.invoke_agent.exception": 0,
+   "gen_ai.execute_tool.exception": 0,
+   "gen_ai.client.inference.exception": 0,
+   "gen_ai.client.inference.operation.details": 0,
+   "gen_ai.client.invoke_agent.exception": 0,
+   "gen_ai.client.embeddings.exception": 0,
+   "gen_ai.client.fetch_response.exception": 0,
+   "gen_ai.client.operation.exception": 0,
+   "gen_ai.client.realtime_session.started": 0
+  },
+  "seen_non_registry_events": {},
+  "registry_coverage": 0.104575165,
+  "matchers": []
+ }
+}

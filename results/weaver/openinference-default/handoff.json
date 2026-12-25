@@ -1,0 +1,3116 @@
+{
+ "samples": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "name": "telemetry.sdk.language",
+      "value": "python",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.name",
+      "value": "opentelemetry",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.version",
+      "value": "1.46.2",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.instance.id",
+      "value": "730e4069-5ec8-434b-bf84-c09c46c98a30",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.name",
+      "value": "tracing-bench",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     }
+    ],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "instrumentation_scope": {
+    "name": "openinference.instrumentation.openai_agents",
+    "version": "2.9.4",
+    "schema_url": null,
+    "attributes": [],
+    "dropped_attributes_count": 0,
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "span": {
+    "name": "response",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "llm.input_messages.1.message.role",
+      "value": "user",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.content",
+      "value": "Why was I charged twice on invoice INV-77? [USER-MARK-3F]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "[{\"content\": \"Why was I charged twice on invoice INV-77? [USER-MARK-3F]\", \"role\": \"user\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.tools.0.tool.json_schema",
+      "value": "{\"type\": \"function\", \"function\": {\"name\": \"transfer_to_billing_agent\", \"description\": \"Handoff to the billing_agent agent to handle the request. \", \"parameters\": {\"additionalProperties\": false, \"properties\": {}, \"required\": [], \"type\": \"object\"}, \"strict\": true}}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.tools.0.tool.json_schema"
+         },
+         "message": "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion"
+         },
+         "message": "Attribute 'llm.token_count.completion' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt"
+         },
+         "message": "Attribute 'llm.token_count.prompt' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.total",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.total"
+         },
+         "message": "Attribute 'llm.token_count.total' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_read",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_read"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_write",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_write"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion_details.reasoning",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion_details.reasoning"
+         },
+         "message": "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+      "value": "transfer_to_billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"value\": \"mock-value\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.finish_reason",
+      "value": "stop",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.finish_reason"
+         },
+         "message": "Attribute 'llm.finish_reason' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.invocation_parameters",
+      "value": "{\"id\": \"resp-mock-7094c94876d66843\", \"created_at\": 1700000000.0, \"model\": \"gpt-4o-mini\", \"service_tier\": \"default\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.invocation_parameters"
+         },
+         "message": "Attribute 'llm.invocation_parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.mime_type"
+         },
+         "message": "Attribute 'output.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "{\"id\":\"resp-mock-7094c94876d66843\",\"access_programs\":null,\"created_at\":1700000000.0,\"error\":null,\"incomplete_details\":null,\"instructions\":null,\"metadata\":null,\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"arguments\":\"{\\\"value\\\": \\\"mock-value\\\"}\",\"call_id\":\"call_mock_001\",\"name\":\"transfer_to_billing_agent\",\"type\":\"function_call\",\"id\":\"fc_mock_001\",\"async_\":null,\"caller\":null,\"namespace\":null,\"status\":\"completed\"}],\"parallel_tool_calls\":null,\"temperature\":null,\"tool_choice\":null,\"tools\":[{\"name\":\"transfer_to_billing_agent\",\"parameters\":{\"additionalProperties\":false,\"properties\":{},\"required\":[],\"type\":\"object\"},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Handoff to the billing_agent agent to handle the request. \",\"output_schema\":null}],\"top_p\":null,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":\"default\",\"status\":\"completed\",\"text\":null,\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":null,\"usage\":{\"input_tokens\":25,\"input_tokens_details\":{\"cache_write_tokens\":8,\"cached_tokens\":5,\"cache_write_tokens_details\":null},\"output_tokens\":12,\"output_tokens_details\":{\"reasoning_tokens\":3},\"total_tokens\":37},\"user\":null}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.system",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.system"
+         },
+         "message": "Attribute 'llm.system' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.model_name",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.model_name"
+         },
+         "message": "Attribute 'llm.model_name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "LLM",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "e104762033c8a23d",
+    "parent_span_id": "d62448027e46afbf",
+    "start_time": "2026-12-21T10:12:44.505718016+00:00",
+    "end_time": "2026-12-21T10:12:44.589093888+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "handoff to billing_agent",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "input.value",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "handoff to billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "handoff to billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "TOOL",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "handoff to billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'handoff to billing_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "handoff to billing_agent"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "26bd594e55df6763",
+    "parent_span_id": "d62448027e46afbf",
+    "start_time": "2026-12-21T10:12:44.606255104+00:00",
+    "end_time": "2026-12-21T10:12:44.606518016+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "turn",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "turn"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "turn"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "d62448027e46afbf",
+    "parent_span_id": "deed05afac878912",
+    "start_time": "2026-12-21T10:12:44.504201984+00:00",
+    "end_time": "2026-12-21T10:12:44.606612992+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "triage_agent",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "graph.node.id",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "graph.node.id"
+         },
+         "message": "Attribute 'graph.node.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "triage_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "agent.name",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "agent.name"
+         },
+         "message": "Attribute 'agent.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "triage_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "AGENT",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "triage_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'triage_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "triage_agent"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "deed05afac878912",
+    "parent_span_id": "864c2ed3c891f051",
+    "start_time": "2026-12-21T10:12:44.504139008+00:00",
+    "end_time": "2026-12-21T10:12:44.606640128+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "response",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "llm.input_messages.1.message.role",
+      "value": "user",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.content",
+      "value": "Why was I charged twice on invoice INV-77? [USER-MARK-3F]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+      "value": "transfer_to_billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"value\": \"mock-value\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.role",
+      "value": "tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.tool_call_id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.tool_call_id"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.tool_call_id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.content",
+      "value": "{\"assistant\": \"billing_agent\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "[{\"content\": \"Why was I charged twice on invoice INV-77? [USER-MARK-3F]\", \"role\": \"user\"}, {\"arguments\": \"{\\\"value\\\": \\\"mock-value\\\"}\", \"call_id\": \"call_mock_001\", \"name\": \"transfer_to_billing_agent\", \"type\": \"function_call\", \"id\": \"fc_mock_001\", \"status\": \"completed\"}, {\"call_id\": \"call_mock_001\", \"output\": \"{\\\"assistant\\\": \\\"billing_agent\\\"}\", \"type\": \"function_call_output\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.tools.0.tool.json_schema",
+      "value": "{\"type\": \"function\", \"function\": {\"name\": \"lookup_invoice\", \"description\": \"Look up an invoice by its id.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"invoice_id\": {\"title\": \"Invoice Id\", \"type\": \"string\"}}, \"required\": [\"invoice_id\"], \"title\": \"lookup_invoice_args\", \"type\": \"object\"}, \"strict\": true}}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.tools.0.tool.json_schema"
+         },
+         "message": "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion"
+         },
+         "message": "Attribute 'llm.token_count.completion' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt"
+         },
+         "message": "Attribute 'llm.token_count.prompt' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.total",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.total"
+         },
+         "message": "Attribute 'llm.token_count.total' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_read",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_read"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_write",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_write"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion_details.reasoning",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion_details.reasoning"
+         },
+         "message": "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_002",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+      "value": "lookup_invoice",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"invoice_id\": \"mock-invoice_id\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.finish_reason",
+      "value": "stop",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.finish_reason"
+         },
+         "message": "Attribute 'llm.finish_reason' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.invocation_parameters",
+      "value": "{\"id\": \"resp-mock-22c62ea5aa612d98\", \"created_at\": 1700000000.0, \"model\": \"gpt-4o-mini\", \"service_tier\": \"default\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.invocation_parameters"
+         },
+         "message": "Attribute 'llm.invocation_parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.mime_type"
+         },
+         "message": "Attribute 'output.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "{\"id\":\"resp-mock-22c62ea5aa612d98\",\"access_programs\":null,\"created_at\":1700000000.0,\"error\":null,\"incomplete_details\":null,\"instructions\":null,\"metadata\":null,\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"arguments\":\"{\\\"invoice_id\\\": \\\"mock-invoice_id\\\"}\",\"call_id\":\"call_mock_002\",\"name\":\"lookup_invoice\",\"type\":\"function_call\",\"id\":\"fc_mock_002\",\"async_\":null,\"caller\":null,\"namespace\":null,\"status\":\"completed\"}],\"parallel_tool_calls\":null,\"temperature\":null,\"tool_choice\":null,\"tools\":[{\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Look up an invoice by its id.\",\"output_schema\":null}],\"top_p\":null,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":\"default\",\"status\":\"completed\",\"text\":null,\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":null,\"usage\":{\"input_tokens\":25,\"input_tokens_details\":{\"cache_write_tokens\":8,\"cached_tokens\":5,\"cache_write_tokens_details\":null},\"output_tokens\":12,\"output_tokens_details\":{\"reasoning_tokens\":3},\"total_tokens\":37},\"user\":null}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.system",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.system"
+         },
+         "message": "Attribute 'llm.system' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.model_name",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.model_name"
+         },
+         "message": "Attribute 'llm.model_name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "LLM",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "c1735eb3d8a8b60e",
+    "parent_span_id": "5fc12e6a352ee0cc",
+    "start_time": "2026-12-21T10:12:44.607368960+00:00",
+    "end_time": "2026-12-21T10:12:44.609548032+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "lookup_invoice",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "tool.name",
+      "value": "lookup_invoice",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "tool.name"
+         },
+         "message": "Attribute 'tool.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "{\"invoice_id\": \"mock-invoice_id\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "Invoice mock-invoice_id: 42.00 EUR, paid [TOOL-MARK-9K]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "tool.description",
+      "value": "Look up an invoice by its id.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "tool.description"
+         },
+         "message": "Attribute 'tool.description' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "tool.parameters",
+      "value": "{\"properties\": {\"invoice_id\": {\"title\": \"Invoice Id\", \"type\": \"string\"}}, \"required\": [\"invoice_id\"], \"title\": \"lookup_invoice_args\", \"type\": \"object\", \"additionalProperties\": false}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "tool.parameters"
+         },
+         "message": "Attribute 'tool.parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "TOOL",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "lookup_invoice"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'lookup_invoice' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "lookup_invoice"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "a0135278547d242e",
+    "parent_span_id": "5fc12e6a352ee0cc",
+    "start_time": "2026-12-21T10:12:44.610217984+00:00",
+    "end_time": "2026-12-21T10:12:44.611154176+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "turn",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "turn"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "turn"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "5fc12e6a352ee0cc",
+    "parent_span_id": "641fe3819b25c4fe",
+    "start_time": "2026-12-21T10:12:44.606775040+00:00",
+    "end_time": "2026-12-21T10:12:44.611369984+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "response",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "llm.input_messages.1.message.role",
+      "value": "user",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.content",
+      "value": "Why was I charged twice on invoice INV-77? [USER-MARK-3F]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+      "value": "transfer_to_billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"value\": \"mock-value\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.role",
+      "value": "tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.tool_call_id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.tool_call_id"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.tool_call_id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.content",
+      "value": "{\"assistant\": \"billing_agent\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.4.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.4.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.4.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.4.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_002",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.4.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.input_messages.4.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.4.message.tool_calls.0.tool_call.function.name",
+      "value": "lookup_invoice",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.4.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.input_messages.4.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"invoice_id\": \"mock-invoice_id\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.5.message.role",
+      "value": "tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.5.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.5.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.5.message.tool_call_id",
+      "value": "call_mock_002",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.5.message.tool_call_id"
+         },
+         "message": "Attribute 'llm.input_messages.5.message.tool_call_id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.5.message.content",
+      "value": "Invoice mock-invoice_id: 42.00 EUR, paid [TOOL-MARK-9K]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.5.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.5.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "[{\"content\": \"Why was I charged twice on invoice INV-77? [USER-MARK-3F]\", \"role\": \"user\"}, {\"arguments\": \"{\\\"value\\\": \\\"mock-value\\\"}\", \"call_id\": \"call_mock_001\", \"name\": \"transfer_to_billing_agent\", \"type\": \"function_call\", \"id\": \"fc_mock_001\", \"status\": \"completed\"}, {\"call_id\": \"call_mock_001\", \"output\": \"{\\\"assistant\\\": \\\"billing_agent\\\"}\", \"type\": \"function_call_output\"}, {\"arguments\": \"{\\\"invoice_id\\\": \\\"mock-invoice_id\\\"}\", \"call_id\": \"call_mock_002\", \"name\": \"lookup_invoice\", \"type\": \"function_call\", \"id\": \"fc_mock_002\", \"status\": \"completed\"}, {\"call_id\": \"call_mock_002\", \"output\": \"Invoice mock-invoice_id: 42.00 EUR, paid [TOOL-MARK-9K]\", \"type\": \"function_call_output\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.tools.0.tool.json_schema",
+      "value": "{\"type\": \"function\", \"function\": {\"name\": \"lookup_invoice\", \"description\": \"Look up an invoice by its id.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"invoice_id\": {\"title\": \"Invoice Id\", \"type\": \"string\"}}, \"required\": [\"invoice_id\"], \"title\": \"lookup_invoice_args\", \"type\": \"object\"}, \"strict\": true}}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.tools.0.tool.json_schema"
+         },
+         "message": "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion"
+         },
+         "message": "Attribute 'llm.token_count.completion' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt"
+         },
+         "message": "Attribute 'llm.token_count.prompt' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.total",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.total"
+         },
+         "message": "Attribute 'llm.token_count.total' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_read",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_read"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_write",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_write"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion_details.reasoning",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion_details.reasoning"
+         },
+         "message": "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.contents.0.message_content.type",
+      "value": "text",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.contents.0.message_content.type"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.contents.0.message_content.type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.contents.0.message_content.text",
+      "value": "This is a response from the mock server.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.contents.0.message_content.text"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.contents.0.message_content.text' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.content",
+      "value": "This is a response from the mock server.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.content"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.0.message.role",
+      "value": "system",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.0.message.content",
+      "value": "You answer billing questions. [SYS-MARK-7Q]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.0.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.0.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.finish_reason",
+      "value": "stop",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.finish_reason"
+         },
+         "message": "Attribute 'llm.finish_reason' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.invocation_parameters",
+      "value": "{\"id\": \"resp-mock-e712793a8d1ab853\", \"created_at\": 1700000000.0, \"instructions\": \"You answer billing questions. [SYS-MARK-7Q]\", \"model\": \"gpt-4o-mini\", \"service_tier\": \"default\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.invocation_parameters"
+         },
+         "message": "Attribute 'llm.invocation_parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.mime_type"
+         },
+         "message": "Attribute 'output.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "{\"id\":\"resp-mock-e712793a8d1ab853\",\"access_programs\":null,\"created_at\":1700000000.0,\"error\":null,\"incomplete_details\":null,\"instructions\":\"You answer billing questions. [SYS-MARK-7Q]\",\"metadata\":null,\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"id\":\"msg-mock-001\",\"content\":[{\"annotations\":[],\"text\":\"This is a response from the mock server.\",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"completed\",\"type\":\"message\",\"phase\":null}],\"parallel_tool_calls\":null,\"temperature\":null,\"tool_choice\":null,\"tools\":[{\"name\":\"lookup_invoice\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"invoice_id\":{\"title\":\"Invoice Id\",\"type\":\"string\"}},\"required\":[\"invoice_id\"],\"title\":\"lookup_invoice_args\",\"type\":\"object\"},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Look up an invoice by its id.\",\"output_schema\":null}],\"top_p\":null,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":\"default\",\"status\":\"completed\",\"text\":null,\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":null,\"usage\":{\"input_tokens\":25,\"input_tokens_details\":{\"cache_write_tokens\":8,\"cached_tokens\":5,\"cache_write_tokens_details\":null},\"output_tokens\":12,\"output_tokens_details\":{\"reasoning_tokens\":3},\"total_tokens\":37},\"user\":null}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.system",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.system"
+         },
+         "message": "Attribute 'llm.system' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.model_name",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.model_name"
+         },
+         "message": "Attribute 'llm.model_name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "LLM",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "aeb3b3e0579c96bb",
+    "parent_span_id": "8492798ad4185faf",
+    "start_time": "2026-12-21T10:12:44.611821056+00:00",
+    "end_time": "2026-12-21T10:12:44.627799040+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "turn",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "turn"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "turn"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "8492798ad4185faf",
+    "parent_span_id": "641fe3819b25c4fe",
+    "start_time": "2026-12-21T10:12:44.611426048+00:00",
+    "end_time": "2026-12-21T10:12:44.628817920+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "billing_agent",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "graph.node.id",
+      "value": "billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "graph.node.id"
+         },
+         "message": "Attribute 'graph.node.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "agent.name",
+      "value": "billing_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "agent.name"
+         },
+         "message": "Attribute 'agent.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "graph.node.parent_id",
+      "value": "triage_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "graph.node.parent_id"
+         },
+         "message": "Attribute 'graph.node.parent_id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "AGENT",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "billing_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'billing_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "billing_agent"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "641fe3819b25c4fe",
+    "parent_span_id": "864c2ed3c891f051",
+    "start_time": "2026-12-21T10:12:44.606700032+00:00",
+    "end_time": "2026-12-21T10:12:44.628935936+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "bench_handoff",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "bench_handoff"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'bench_handoff' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "bench_handoff"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "864c2ed3c891f051",
+    "parent_span_id": "239300ba10edbc9d",
+    "start_time": "2026-12-21T10:12:44.503858176+00:00",
+    "end_time": "2026-12-21T10:12:44.628976128+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "bench_handoff",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "AGENT",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "bench_handoff"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'bench_handoff' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "bench_handoff"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "a6cd354aed9602c4de6410cf8ed62887",
+    "span_id": "239300ba10edbc9d",
+    "start_time": "2026-12-21T10:12:44.503796+00:00",
+    "end_time": "2026-12-21T10:12:44.629011+00:00"
+   }
+  }
+ ],
+ "statistics": {
+  "total_entities": 130,
+  "total_entities_by_type": {
+   "instrumentation_scope": 1,
+   "resource": 1,
+   "attribute": 116,
+   "span": 12
+  },
+  "total_advisories": 123,
+  "advice_level_counts": {
+   "violation": 123
+  },
+  "highest_advice_level_counts": {
+   "violation": 123
+  },
+  "no_advice_count": 7,
+  "advice_type_counts": {
+   "span_status_ok_set_by_instrumentation": 12,
+   "missing_attribute": 111
+  },
+  "advice_message_counts": {
+   "Attribute 'input.mime_type' does not exist in the registry.": 4,
+   "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.": 3,
+   "Attribute 'llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.4.message.role' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.0.message.role' does not exist in the registry.": 1,
+   "Span 'billing_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Span 'lookup_invoice' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'tool.description' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.name' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.id' does not exist in the registry.": 2,
+   "Attribute 'llm.output_messages.0.message.content' does not exist in the registry.": 1,
+   "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 3,
+   "Attribute 'output.mime_type' does not exist in the registry.": 3,
+   "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.": 3,
+   "Attribute 'output.value' does not exist in the registry.": 5,
+   "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 3,
+   "Attribute 'agent.name' does not exist in the registry.": 2,
+   "Attribute 'tool.name' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.id' does not exist in the registry.": 2,
+   "Attribute 'llm.system' does not exist in the registry.": 3,
+   "Attribute 'llm.invocation_parameters' does not exist in the registry.": 3,
+   "Attribute 'llm.finish_reason' does not exist in the registry.": 3,
+   "Attribute 'llm.input_messages.3.message.role' does not exist in the registry.": 2,
+   "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.": 2,
+   "Attribute 'tool.parameters' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.": 3,
+   "Attribute 'llm.input_messages.2.message.role' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.4.message.tool_calls.0.tool_call.id' does not exist in the registry.": 1,
+   "Attribute 'llm.token_count.completion' does not exist in the registry.": 3,
+   "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.": 3,
+   "Attribute 'llm.model_name' does not exist in the registry.": 3,
+   "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.": 3,
+   "Attribute 'llm.input_messages.4.message.tool_calls.0.tool_call.function.name' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.contents.0.message_content.type' does not exist in the registry.": 1,
+   "Attribute 'graph.node.parent_id' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.3.message.tool_call_id' does not exist in the registry.": 2,
+   "Span 'handoff to billing_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'openinference.span.kind' does not exist in the registry.": 12,
+   "Span 'bench_handoff' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 2,
+   "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.name' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.5.message.content' does not exist in the registry.": 1,
+   "Attribute 'graph.node.id' does not exist in the registry.": 2,
+   "Attribute 'llm.token_count.total' does not exist in the registry.": 3,
+   "Attribute 'input.value' does not exist in the registry.": 5,
+   "Attribute 'llm.token_count.prompt' does not exist in the registry.": 3,
+   "Span 'triage_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'llm.input_messages.0.message.content' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.5.message.role' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.": 3,
+   "Attribute 'llm.input_messages.3.message.content' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.5.message.tool_call_id' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.contents.0.message_content.text' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.": 3
+  },
+  "seen_registry_attributes": {
+   "a2a.message.id": 0,
+   "gen_ai.response.model": 0,
+   "gen_ai.memory.record.id": 0,
+   "gen_ai.response.status": 0,
+   "gen_ai.operation.name": 0,
+   "exception.message": 0,
+   "gen_ai.output.type": 0,
+   "gen_ai.request.presence_penalty": 0,
+   "mcp.resource.uri": 0,
+   "gen_ai.request.frequency_penalty": 0,
+   "jsonrpc.request.id": 0,
+   "gen_ai.usage.image.cache_read.input_tokens": 0,
+   "gen_ai.usage.reasoning.output_tokens": 0,
+   "server.address": 0,
+   "jsonrpc.protocol.version": 0,
+   "gen_ai.retrieval.documents": 0,
+   "gen_ai.evaluation.name": 0,
+   "gen_ai.system_instructions": 0,
+   "gen_ai.usage.image.input_tokens": 0,
+   "gen_ai.tool.call.id": 0,
+   "error.type": 0,
+   "gen_ai.usage.text.output_tokens": 0,
+   "gen_ai.main_agent.name": 0,
+   "gen_ai.prompt.version": 0,
+   "gen_ai.agent.id": 0,
+   "gen_ai.request.previous_response.id": 0,
+   "openai.response.system_fingerprint": 0,
+   "client.address": 0,
+   "gen_ai.tool.definitions_ref": 0,
+   "gen_ai.evaluation.explanation": 0,
+   "gen_ai.token.modality": 0,
+   "gen_ai.request.seed": 0,
+   "gen_ai.memory.query.text": 0,
+   "server.port": 0,
+   "a2a.task.state": 0,
+   "openai.request.service_tier": 0,
+   "gen_ai.usage.image.output_tokens": 0,
+   "gen_ai.usage.audio.input_tokens": 0,
+   "gen_ai.request.top_k": 0,
+   "rpc.status_code": 0,
+   "a2a.method.name": 0,
+   "network.transport": 0,
+   "gen_ai.retrieval.top_k": 0,
+   "gen_ai.request.stream_cursor": 0,
+   "gen_ai.tool.type": 0,
+   "gen_ai.tool.call.arguments": 0,
+   "gen_ai.skill.resource.name": 0,
+   "gen_ai.agent.description": 0,
+   "gen_ai.usage.cache_write.input_tokens": 0,
+   "gen_ai.request.model": 0,
+   "gen_ai.tool.name": 0,
+   "gen_ai.main_agent.description": 0,
+   "a2a.message.reference_task_ids": 0,
+   "openai.response.service_tier": 0,
+   "gen_ai.embeddings.dimension.count": 0,
+   "gen_ai.prompt.variables": 0,
+   "mcp.session.id": 0,
+   "gen_ai.memory.record.count": 0,
+   "exception.type": 0,
+   "gen_ai.memory.store.id": 0,
+   "gen_ai.tool.call.result": 0,
+   "gen_ai.response.time_to_first_chunk": 0,
+   "gen_ai.tool.description": 0,
+   "openai.api.type": 0,
+   "gen_ai.request.stream": 0,
+   "aws.bedrock.knowledge_base.id": 0,
+   "gen_ai.usage.cache_read.input_tokens": 0,
+   "gen_ai.conversation.id": 0,
+   "gen_ai.usage.audio.cache_read.input_tokens": 0,
+   "gen_ai.usage.audio.output_tokens": 0,
+   "gen_ai.usage.text.input_tokens": 0,
+   "network.protocol.name": 0,
+   "gen_ai.evaluation.score.label": 0,
+   "a2a.protocol.version": 0,
+   "mcp.protocol.version": 0,
+   "network.protocol.version": 0,
+   "gen_ai.prompt.name": 0,
+   "gen_ai.request.top_p": 0,
+   "gen_ai.agent.version": 0,
+   "gen_ai.request.max_tokens": 0,
+   "gen_ai.request.choice.count": 0,
+   "a2a.tenant": 0,
+   "gen_ai.skill.description": 0,
+   "gen_ai.response.id": 0,
+   "gen_ai.memory.records": 0,
+   "gen_ai.provider.name": 0,
+   "gen_ai.usage.text.cache_read.input_tokens": 0,
+   "gen_ai.tool.definitions": 0,
+   "gen_ai.input.messages_ref": 0,
+   "exception.stacktrace": 0,
+   "a2a.task.id": 0,
+   "gen_ai.data_source.id": 0,
+   "gen_ai.request.encoding_formats": 0,
+   "gen_ai.transfer.target.name": 0,
+   "aws.bedrock.guardrail.id": 0,
+   "client.port": 0,
+   "mcp.method.name": 0,
+   "gen_ai.transfer.mode": 0,
+   "gen_ai.response.finish_reasons": 0,
+   "gen_ai.request.stop_sequences": 0,
+   "gen_ai.agent.name": 0,
+   "gen_ai.main_agent.id": 0,
+   "gen_ai.system_instructions_ref": 0,
+   "gen_ai.usage.input_tokens": 0,
+   "gen_ai.request.reasoning.level": 0,
+   "gen_ai.evaluation.score.value": 0,
+   "gen_ai.realtime_session.id": 0,
+   "gen_ai.output.messages": 0,
+   "gen_ai.usage.output_tokens": 0,
+   "gen_ai.skill.name": 0,
+   "gen_ai.output.messages_ref": 0,
+   "gen_ai.retrieval.query.text": 0,
+   "gen_ai.request.temperature": 0,
+   "gen_ai.conversation.compacted": 0,
+   "gen_ai.input.messages": 0,
+   "gen_ai.skill.source.uri": 0
+  },
+  "seen_non_registry_attributes": {
+   "output.value": 5,
+   "input.value": 5,
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments": 2,
+   "llm.input_messages.4.message.role": 1,
+   "llm.input_messages.5.message.role": 1,
+   "llm.input_messages.5.message.content": 1,
+   "llm.token_count.total": 3,
+   "llm.output_messages.0.message.contents.0.message_content.type": 1,
+   "llm.input_messages.3.message.tool_call_id": 2,
+   "llm.input_messages.4.message.tool_calls.0.tool_call.id": 1,
+   "llm.input_messages.2.message.role": 2,
+   "llm.input_messages.3.message.content": 2,
+   "llm.input_messages.4.message.tool_calls.0.tool_call.function.name": 1,
+   "llm.input_messages.0.message.role": 1,
+   "telemetry.sdk.name": 1,
+   "llm.output_messages.0.message.role": 3,
+   "llm.token_count.prompt_details.cache_write": 3,
+   "llm.finish_reason": 3,
+   "graph.node.parent_id": 1,
+   "openinference.span.kind": 12,
+   "llm.invocation_parameters": 3,
+   "llm.output_messages.0.message.tool_calls.0.tool_call.id": 2,
+   "service.name": 1,
+   "llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments": 1,
+   "llm.output_messages.0.message.contents.0.message_content.text": 1,
+   "llm.input_messages.0.message.content": 1,
+   "llm.output_messages.0.message.content": 1,
+   "llm.token_count.completion": 3,
+   "llm.token_count.completion_details.reasoning": 3,
+   "llm.input_messages.5.message.tool_call_id": 1,
+   "llm.input_messages.1.message.content": 3,
+   "service.instance.id": 1,
+   "output.mime_type": 3,
+   "agent.name": 2,
+   "telemetry.sdk.language": 1,
+   "telemetry.sdk.version": 1,
+   "llm.tools.0.tool.json_schema": 3,
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.name": 2,
+   "llm.model_name": 3,
+   "llm.input_messages.2.message.tool_calls.0.tool_call.id": 2,
+   "llm.input_messages.3.message.role": 2,
+   "llm.system": 3,
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.name": 2,
+   "llm.input_messages.1.message.role": 3,
+   "llm.token_count.prompt": 3,
+   "tool.name": 1,
+   "input.mime_type": 4,
+   "tool.description": 1,
+   "tool.parameters": 1,
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments": 2,
+   "graph.node.id": 2,
+   "llm.token_count.prompt_details.cache_read": 3
+  },
+  "seen_registry_metrics": {
+   "gen_ai.client.inference.operation.output_tokens": 0,
+   "gen_ai.client.inference.usage.input_tokens": 0,
+   "gen_ai.invoke_agent.tool_calls": 0,
+   "mcp.client.operation.duration": 0,
+   "gen_ai.server.request.duration": 0,
+   "gen_ai.client.inference.operation.input_tokens": 0,
+   "gen_ai.retrieval.duration": 0,
+   "gen_ai.invoke_agent.duration": 0,
+   "gen_ai.invoke_agent.inference_calls": 0,
+   "gen_ai.server.time_per_output_token": 0,
+   "gen_ai.server.time_to_first_token": 0,
+   "mcp.client.session.duration": 0,
+   "mcp.server.session.duration": 0,
+   "gen_ai.client.inference.usage.cache_write.input_tokens": 0,
+   "gen_ai.client.inference.usage.output_tokens": 0,
+   "gen_ai.client.inference.duration": 0,
+   "gen_ai.client.invoke_agent.duration": 0,
+   "gen_ai.client.inference.usage.reasoning.output_tokens": 0,
+   "gen_ai.execute_tool.duration": 0,
+   "mcp.server.operation.duration": 0,
+   "gen_ai.client.inference.usage.cache_read.input_tokens": 0,
+   "gen_ai.client.operation.duration": 0,
+   "gen_ai.client.inference.time_per_output_chunk": 0,
+   "gen_ai.client.embeddings.operation.input_tokens": 0,
+   "gen_ai.client.embeddings.duration": 0,
+   "gen_ai.client.inference.time_to_first_chunk": 0
+  },
+  "seen_non_registry_metrics": {},
+  "seen_registry_events": {
+   "gen_ai.client.embeddings.exception": 0,
+   "gen_ai.execute_tool.exception": 0,
+   "gen_ai.client.inference.operation.details": 0,
+   "gen_ai.evaluation.result": 0,
+   "gen_ai.client.invoke_agent.exception": 0,
+   "gen_ai.client.realtime_session.started": 0,
+   "gen_ai.client.realtime_session.ended": 0,
+   "gen_ai.client.inference.exception": 0,
+   "gen_ai.invoke_agent.exception": 0,
+   "gen_ai.client.operation.exception": 0,
+   "gen_ai.client.fetch_response.exception": 0
+  },
+  "seen_non_registry_events": {},
+  "registry_coverage": 0.0,
+  "matchers": []
+ }
+}

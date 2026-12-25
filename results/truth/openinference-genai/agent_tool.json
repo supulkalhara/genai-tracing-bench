@@ -1,0 +1,62 @@
+{
+ "family": "openinference",
+ "workload": "agent_tool",
+ "calls": [
+  {
+   "usage": {
+    "requests": 1,
+    "input_tokens": 25,
+    "input_tokens_details": "InputTokensDetails(cache_write_tokens=8, cached_tokens=5, cache_write_tokens_details=None)",
+    "output_tokens": 12,
+    "output_tokens_details": "OutputTokensDetails(reasoning_tokens=3)",
+    "total_tokens": 37,
+    "request_usage_entries": []
+   },
+   "response_id": "resp-mock-43d69b80f656b00f",
+   "output": [
+    {
+     "arguments": "{\"city\": \"mock-city\"}",
+     "call_id": "call_mock_001",
+     "name": "get_weather",
+     "type": "function_call",
+     "id": "fc_mock_001",
+     "async_": null,
+     "caller": null,
+     "namespace": null,
+     "status": "completed"
+    }
+   ]
+  },
+  {
+   "usage": {
+    "requests": 1,
+    "input_tokens": 25,
+    "input_tokens_details": "InputTokensDetails(cache_write_tokens=8, cached_tokens=5, cache_write_tokens_details=None)",
+    "output_tokens": 12,
+    "output_tokens_details": "OutputTokensDetails(reasoning_tokens=3)",
+    "total_tokens": 37,
+    "request_usage_entries": []
+   },
+   "response_id": "resp-mock-3d80dd89fbea89d8",
+   "output": [
+    {
+     "id": "msg-mock-001",
+     "content": [
+      {
+       "annotations": [],
+       "text": "This is a response from the mock server.",
+       "type": "output_text",
+       "logprobs": null
+      }
+     ],
+     "role": "assistant",
+     "status": "completed",
+     "type": "message",
+     "phase": null
+    }
+   ]
+  }
+ ],
+ "final_output": "This is a response from the mock server.",
+ "last_agent": "weather_agent"
+}

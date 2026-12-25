@@ -1,0 +1,6 @@
+# config	family	targets	environment (space-separated KEY=VALUE)
+openllmetry-default	openllmetry	openai,agents	-
+openinference-default	openinference	openai,agents	-
+openinference-genai	openinference	openai,agents	OPENINFERENCE_ENABLE_GENAI_SEMCONV=true
+official-default	official	openai,agents	-
+official-content	official	openai,agents	OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=SPAN_AND_EVENT

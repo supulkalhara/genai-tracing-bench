@@ -1,0 +1,39 @@
+{
+ "family": "openllmetry",
+ "workload": "chat",
+ "calls": [
+  {
+   "id": "chatcmpl-mock-001",
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "logprobs": null,
+     "message": {
+      "content": "This is a response from the mock server.",
+      "refusal": null,
+      "role": "assistant",
+      "annotations": null,
+      "audio": null,
+      "function_call": null,
+      "tool_calls": null
+     }
+    }
+   ],
+   "created": 1700000000,
+   "model": "gpt-4o-mini",
+   "object": "chat.completion",
+   "metadata": null,
+   "moderation": null,
+   "service_tier": "default",
+   "system_fingerprint": null,
+   "usage": {
+    "completion_tokens": 12,
+    "prompt_tokens": 25,
+    "total_tokens": 37,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+   }
+  }
+ ]
+}

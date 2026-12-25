@@ -1,0 +1,12 @@
+  from opentelemetry.sdk._logs import LoggerProvider
+~/career-ops-data/output/papers/p5-tracing/bench/workloads.py:22: DeprecationWarning: The opentelemetry.exporter.otlp.proto.http._log_exporter module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.exporter.otlp.proto.http.log_exporter instead.
+  from opentelemetry.exporter.otlp.proto.http._log_exporter import OTLPLogExporter
+Traceback (most recent call last):
+  File "~/career-ops-data/output/papers/p5-tracing/bench/workloads.py", line 54, in <module>
+    __import__(inst, fromlist=['x']).OpenAIInstrumentor().instrument(tracer_provider=tp)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/tracing-bench/venvs/official-legacy/lib/python3.12/site-packages/opentelemetry/instrumentation/openai_v2/__init__.py", line 85, in <module>
+    from opentelemetry.instrumentation.openai_v2.utils import is_content_enabled
+  File "~/.cache/tracing-bench/venvs/official-legacy/lib/python3.12/site-packages/opentelemetry/instrumentation/openai_v2/utils.py", line 23, in <module>
+    from httpx import URL
+ModuleNotFoundError: No module named 'httpx'

@@ -1,0 +1,71 @@
+check	policies	config	weaver	scorer
+error.type missing on failure	patched	official-content	0	0
+error.type missing on failure	patched	official-default	0	0
+error.type missing on failure	patched	openinference-default	2	2
+error.type missing on failure	patched	openinference-genai	2	2
+error.type missing on failure	patched	openllmetry-default	1	1
+error.type missing on failure	pinned	official-content	0	0
+error.type missing on failure	pinned	official-default	0	0
+error.type missing on failure	pinned	openinference-default	2	2
+error.type missing on failure	pinned	openinference-genai	2	2
+error.type missing on failure	pinned	openllmetry-default	1	1
+invalid message content	patched	official-content	0	0
+invalid message content	patched	official-default	0	0
+invalid message content	patched	openinference-default	0	0
+invalid message content	patched	openinference-genai	0	0
+invalid message content	patched	openllmetry-default	0	0
+invalid message content	pinned	official-content	0	0
+invalid message content	pinned	official-default	0	0
+invalid message content	pinned	openinference-default	0	0
+invalid message content	pinned	openinference-genai	0	0
+invalid message content	pinned	openllmetry-default	0	0
+required attribute missing	patched	official-content	0	0
+required attribute missing	patched	official-default	0	0
+required attribute missing	patched	openinference-default	0	0
+required attribute missing	patched	openinference-genai	1	1
+required attribute missing	patched	openllmetry-default	0	0
+required attribute missing	pinned	official-content	0	0
+required attribute missing	pinned	official-default	0	0
+required attribute missing	pinned	openinference-default	0	0
+required attribute missing	pinned	openinference-genai	0	1
+required attribute missing	pinned	openllmetry-default	0	0
+status OK set	patched	official-content	0	0
+status OK set	patched	official-default	0	0
+status OK set	patched	openinference-default	31	31
+status OK set	patched	openinference-genai	31	31
+status OK set	patched	openllmetry-default	18	18
+status OK set	pinned	official-content	0	0
+status OK set	pinned	official-default	0	0
+status OK set	pinned	openinference-default	31	31
+status OK set	pinned	openinference-genai	31	31
+status OK set	pinned	openllmetry-default	18	18
+unexpected span kind	patched	official-content	0	0
+unexpected span kind	patched	official-default	0	0
+unexpected span kind	patched	openinference-default	0	0
+unexpected span kind	patched	openinference-genai	12	12
+unexpected span kind	patched	openllmetry-default	0	0
+unexpected span kind	pinned	official-content	0	0
+unexpected span kind	pinned	official-default	0	0
+unexpected span kind	pinned	openinference-default	0	0
+unexpected span kind	pinned	openinference-genai	0	12
+unexpected span kind	pinned	openllmetry-default	0	0
+unexpected span name	patched	official-content	0	0
+unexpected span name	patched	official-default	0	0
+unexpected span name	patched	openinference-default	0	0
+unexpected span name	patched	openinference-genai	23	23
+unexpected span name	patched	openllmetry-default	19	19
+unexpected span name	pinned	official-content	3	0
+unexpected span name	pinned	official-default	3	0
+unexpected span name	pinned	openinference-default	0	0
+unexpected span name	pinned	openinference-genai	23	23
+unexpected span name	pinned	openllmetry-default	19	19
+unregistered span attribute keys	patched	official-content	2	2
+unregistered span attribute keys	patched	official-default	2	2
+unregistered span attribute keys	patched	openinference-default	47	47
+unregistered span attribute keys	patched	openinference-genai	47	47
+unregistered span attribute keys	patched	openllmetry-default	7	7
+unregistered span attribute keys	pinned	official-content	2	2
+unregistered span attribute keys	pinned	official-default	2	2
+unregistered span attribute keys	pinned	openinference-default	47	47
+unregistered span attribute keys	pinned	openinference-genai	47	47
+unregistered span attribute keys	pinned	openllmetry-default	7	7

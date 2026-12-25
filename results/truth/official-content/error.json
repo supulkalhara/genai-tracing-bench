@@ -1,0 +1,16 @@
+{
+ "family": "official",
+ "workload": "error",
+ "calls": [
+  {
+   "error": "BadRequestError",
+   "status": 400,
+   "body": {
+    "code": "mock_rejected",
+    "message": "The mock server rejected this request.",
+    "param": null,
+    "type": "invalid_request_error"
+   }
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+Requires-Dist: opentelemetry-api~=1.39
+Requires-Dist: opentelemetry-instrumentation~=0.60b0
+Requires-Dist: opentelemetry-semantic-conventions~=0.60b0
+Requires-Dist: opentelemetry-util-genai>=0.4b0.dev
+Requires-Dist: openai>=1.26.0; extra == 'instruments'

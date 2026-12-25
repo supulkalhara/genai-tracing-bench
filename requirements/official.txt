@@ -1,0 +1,4 @@
+-r common.txt
+opentelemetry-instrumentation-genai-openai==1.4b0
+opentelemetry-instrumentation-genai-openai-agents==1.4b0
+opentelemetry-util-genai==1.4b0

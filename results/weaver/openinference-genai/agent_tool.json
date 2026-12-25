@@ -1,0 +1,2926 @@
+{
+ "samples": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "name": "telemetry.sdk.language",
+      "value": "python",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.name",
+      "value": "opentelemetry",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "telemetry.sdk.version",
+      "value": "1.46.2",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.instance.id",
+      "value": "9e253cce-ea98-440f-bb11-60e42c0973dd",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     },
+     {
+      "name": "service.name",
+      "value": "tracing-bench",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [],
+       "highest_advice_level": null
+      }
+     }
+    ],
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "instrumentation_scope": {
+    "name": "openinference.instrumentation.openai_agents",
+    "version": "2.9.4",
+    "schema_url": null,
+    "attributes": [],
+    "dropped_attributes_count": 0,
+    "live_check_result": {
+     "all_advice": [],
+     "highest_advice_level": null
+    }
+   }
+  },
+  {
+   "span": {
+    "name": "response",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "llm.input_messages.1.message.role",
+      "value": "user",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.content",
+      "value": "What is the weather in Lisbon today? [USER-MARK-3F]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "[{\"content\": \"What is the weather in Lisbon today? [USER-MARK-3F]\", \"role\": \"user\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.tools.0.tool.json_schema",
+      "value": "{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Return the current weather for a city.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_args\", \"type\": \"object\"}, \"strict\": true}}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.tools.0.tool.json_schema"
+         },
+         "message": "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion"
+         },
+         "message": "Attribute 'llm.token_count.completion' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt"
+         },
+         "message": "Attribute 'llm.token_count.prompt' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.total",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.total"
+         },
+         "message": "Attribute 'llm.token_count.total' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_read",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_read"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_write",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_write"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion_details.reasoning",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion_details.reasoning"
+         },
+         "message": "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+      "value": "get_weather",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"city\": \"mock-city\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.finish_reason",
+      "value": "stop",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.finish_reason"
+         },
+         "message": "Attribute 'llm.finish_reason' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.invocation_parameters",
+      "value": "{\"id\": \"resp-mock-43d69b80f656b00f\", \"created_at\": 1700000000.0, \"model\": \"gpt-4o-mini\", \"service_tier\": \"default\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.invocation_parameters"
+         },
+         "message": "Attribute 'llm.invocation_parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.mime_type"
+         },
+         "message": "Attribute 'output.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "{\"id\":\"resp-mock-43d69b80f656b00f\",\"access_programs\":null,\"created_at\":1700000000.0,\"error\":null,\"incomplete_details\":null,\"instructions\":null,\"metadata\":null,\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"arguments\":\"{\\\"city\\\": \\\"mock-city\\\"}\",\"call_id\":\"call_mock_001\",\"name\":\"get_weather\",\"type\":\"function_call\",\"id\":\"fc_mock_001\",\"async_\":null,\"caller\":null,\"namespace\":null,\"status\":\"completed\"}],\"parallel_tool_calls\":null,\"temperature\":null,\"tool_choice\":null,\"tools\":[{\"name\":\"get_weather\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"city\":{\"title\":\"City\",\"type\":\"string\"}},\"required\":[\"city\"],\"title\":\"get_weather_args\",\"type\":\"object\"},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Return the current weather for a city.\",\"output_schema\":null}],\"top_p\":null,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":\"default\",\"status\":\"completed\",\"text\":null,\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":null,\"usage\":{\"input_tokens\":25,\"input_tokens_details\":{\"cache_write_tokens\":8,\"cached_tokens\":5,\"cache_write_tokens_details\":null},\"output_tokens\":12,\"output_tokens_details\":{\"reasoning_tokens\":3},\"total_tokens\":37},\"user\":null}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.system",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.system"
+         },
+         "message": "Attribute 'llm.system' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.model_name",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.model_name"
+         },
+         "message": "Attribute 'llm.model_name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "LLM",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_read.input_tokens",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_read.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_write.input_tokens",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_write.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_write.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"What is the weather in Lisbon today? [USER-MARK-3F]\"}]}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"get_weather\", \"arguments\": {\"city\": \"mock-city\"}, \"id\": \"call_mock_001\"}], \"finish_reason\": \"stop\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "stop"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "resp-mock-43d69b80f656b00f",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.definitions",
+      "value": "[{\"type\": \"function\", \"name\": \"get_weather\", \"description\": \"Return the current weather for a city.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_args\", \"type\": \"object\"}}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.definitions",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "chat gpt-4o-mini",
+        "keyed_attr": "gen_ai.request.model",
+        "operation": "chat"
+       },
+       "message": "chat span name should be 'chat gpt-4o-mini', got 'response'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "genai_expected_attribute_missing",
+       "context": {
+        "missing_attribute": "server.address",
+        "operation": "chat"
+       },
+       "message": "Span 'response' (operation 'chat') is missing expected attribute 'server.address'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "6f0bfaa06aff207a",
+    "parent_span_id": "e43c634894bd2140",
+    "start_time": "2026-12-21T10:12:50.605529088+00:00",
+    "end_time": "2026-12-21T10:12:50.686589952+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "get_weather",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "tool.name",
+      "value": "get_weather",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "tool.name"
+         },
+         "message": "Attribute 'tool.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "{\"city\": \"mock-city\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "Sunny, 21 C in mock-city [TOOL-MARK-9K]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "tool.description",
+      "value": "Return the current weather for a city.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "tool.description"
+         },
+         "message": "Attribute 'tool.description' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "tool.parameters",
+      "value": "{\"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_args\", \"type\": \"object\", \"additionalProperties\": false}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "tool.parameters"
+         },
+         "message": "Attribute 'tool.parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "TOOL",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "execute_tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.name",
+      "value": "get_weather",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.type",
+      "value": "function",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.type",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.type' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.description",
+      "value": "Return the current weather for a city.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.description",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.description' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.call.arguments",
+      "value": "{\"city\": \"mock-city\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.call.arguments",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.call.arguments' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.call.result",
+      "value": "Sunny, 21 C in mock-city [TOOL-MARK-9K]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.call.result",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.call.result' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "get_weather"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "execute_tool get_weather",
+        "keyed_attr": "gen_ai.tool.name",
+        "operation": "execute_tool"
+       },
+       "message": "execute_tool span name should be 'execute_tool get_weather', got 'get_weather'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "get_weather"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'get_weather' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "get_weather"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "4a1c4c28264a4058",
+    "parent_span_id": "e43c634894bd2140",
+    "start_time": "2026-12-21T10:12:50.703598080+00:00",
+    "end_time": "2026-12-21T10:12:50.704308992+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "turn",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "turn"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "turn"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "e43c634894bd2140",
+    "parent_span_id": "4d4983a6d774abf7",
+    "start_time": "2026-12-21T10:12:50.604058112+00:00",
+    "end_time": "2026-12-21T10:12:50.704652032+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "response",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "llm.input_messages.1.message.role",
+      "value": "user",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.1.message.content",
+      "value": "What is the weather in Lisbon today? [USER-MARK-3F]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.1.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.id"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+      "value": "get_weather",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+      "value": "{\"city\": \"mock-city\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments"
+         },
+         "message": "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.role",
+      "value": "tool",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.tool_call_id",
+      "value": "call_mock_001",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.tool_call_id"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.tool_call_id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.3.message.content",
+      "value": "Sunny, 21 C in mock-city [TOOL-MARK-9K]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.3.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.3.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.mime_type"
+         },
+         "message": "Attribute 'input.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "input.value",
+      "value": "[{\"content\": \"What is the weather in Lisbon today? [USER-MARK-3F]\", \"role\": \"user\"}, {\"arguments\": \"{\\\"city\\\": \\\"mock-city\\\"}\", \"call_id\": \"call_mock_001\", \"name\": \"get_weather\", \"type\": \"function_call\", \"id\": \"fc_mock_001\", \"status\": \"completed\"}, {\"call_id\": \"call_mock_001\", \"output\": \"Sunny, 21 C in mock-city [TOOL-MARK-9K]\", \"type\": \"function_call_output\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "input.value"
+         },
+         "message": "Attribute 'input.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.tools.0.tool.json_schema",
+      "value": "{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Return the current weather for a city.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_args\", \"type\": \"object\"}, \"strict\": true}}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.tools.0.tool.json_schema"
+         },
+         "message": "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion"
+         },
+         "message": "Attribute 'llm.token_count.completion' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt"
+         },
+         "message": "Attribute 'llm.token_count.prompt' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.total",
+      "value": 37,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.total"
+         },
+         "message": "Attribute 'llm.token_count.total' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_read",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_read"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.prompt_details.cache_write",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.prompt_details.cache_write"
+         },
+         "message": "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.token_count.completion_details.reasoning",
+      "value": 3,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.token_count.completion_details.reasoning"
+         },
+         "message": "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.role",
+      "value": "assistant",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.contents.0.message_content.type",
+      "value": "text",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.contents.0.message_content.type"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.contents.0.message_content.type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.contents.0.message_content.text",
+      "value": "This is a response from the mock server.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.contents.0.message_content.text"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.contents.0.message_content.text' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.output_messages.0.message.content",
+      "value": "This is a response from the mock server.",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.output_messages.0.message.content"
+         },
+         "message": "Attribute 'llm.output_messages.0.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.0.message.role",
+      "value": "system",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.0.message.role"
+         },
+         "message": "Attribute 'llm.input_messages.0.message.role' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.input_messages.0.message.content",
+      "value": "You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.input_messages.0.message.content"
+         },
+         "message": "Attribute 'llm.input_messages.0.message.content' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.finish_reason",
+      "value": "stop",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.finish_reason"
+         },
+         "message": "Attribute 'llm.finish_reason' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.invocation_parameters",
+      "value": "{\"id\": \"resp-mock-3d80dd89fbea89d8\", \"created_at\": 1700000000.0, \"instructions\": \"You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]\", \"model\": \"gpt-4o-mini\", \"service_tier\": \"default\"}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.invocation_parameters"
+         },
+         "message": "Attribute 'llm.invocation_parameters' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.mime_type",
+      "value": "application/json",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.mime_type"
+         },
+         "message": "Attribute 'output.mime_type' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "output.value",
+      "value": "{\"id\":\"resp-mock-3d80dd89fbea89d8\",\"access_programs\":null,\"created_at\":1700000000.0,\"error\":null,\"incomplete_details\":null,\"instructions\":\"You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]\",\"metadata\":null,\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"id\":\"msg-mock-001\",\"content\":[{\"annotations\":[],\"text\":\"This is a response from the mock server.\",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"completed\",\"type\":\"message\",\"phase\":null}],\"parallel_tool_calls\":null,\"temperature\":null,\"tool_choice\":null,\"tools\":[{\"name\":\"get_weather\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"city\":{\"title\":\"City\",\"type\":\"string\"}},\"required\":[\"city\"],\"title\":\"get_weather_args\",\"type\":\"object\"},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Return the current weather for a city.\",\"output_schema\":null}],\"top_p\":null,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":\"default\",\"status\":\"completed\",\"text\":null,\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":null,\"usage\":{\"input_tokens\":25,\"input_tokens_details\":{\"cache_write_tokens\":8,\"cached_tokens\":5,\"cache_write_tokens_details\":null},\"output_tokens\":12,\"output_tokens_details\":{\"reasoning_tokens\":3},\"total_tokens\":37},\"user\":null}",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "output.value"
+         },
+         "message": "Attribute 'output.value' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.system",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.system"
+         },
+         "message": "Attribute 'llm.system' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "llm.model_name",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "llm.model_name"
+         },
+         "message": "Attribute 'llm.model_name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "LLM",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "chat",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.provider.name",
+      "value": "openai",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.provider.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.provider.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.request.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.request.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.request.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.input_tokens",
+      "value": 25,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.output_tokens",
+      "value": 12,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.output_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_read.input_tokens",
+      "value": 5,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_read.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.usage.cache_write.input_tokens",
+      "value": 8,
+      "type": "int",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.usage.cache_write.input_tokens",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.usage.cache_write.input_tokens' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.input.messages",
+      "value": "[{\"role\": \"system\", \"parts\": [{\"type\": \"text\", \"content\": \"You are a support assistant for the tracing benchmark. [SYS-MARK-7Q]\"}]}, {\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"What is the weather in Lisbon today? [USER-MARK-3F]\"}]}, {\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"name\": \"get_weather\", \"arguments\": {\"city\": \"mock-city\"}, \"id\": \"call_mock_001\"}]}, {\"role\": \"tool\", \"parts\": [{\"type\": \"tool_call_response\", \"id\": \"call_mock_001\", \"response\": \"Sunny, 21 C in mock-city [TOOL-MARK-9K]\"}]}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.input.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.input.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.output.messages",
+      "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"This is a response from the mock server.\"}], \"finish_reason\": \"stop\"}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.output.messages",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.output.messages' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.finish_reasons",
+      "value": [
+       "stop"
+      ],
+      "type": "string[]",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.finish_reasons",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.id",
+      "value": "resp-mock-3d80dd89fbea89d8",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.id",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.id' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.response.model",
+      "value": "gpt-4o-mini",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.response.model",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.response.model' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.tool.definitions",
+      "value": "[{\"type\": \"function\", \"name\": \"get_weather\", \"description\": \"Return the current weather for a city.\", \"parameters\": {\"additionalProperties\": false, \"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_args\", \"type\": \"object\"}}]",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.tool.definitions",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "response"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "chat gpt-4o-mini",
+        "keyed_attr": "gen_ai.request.model",
+        "operation": "chat"
+       },
+       "message": "chat span name should be 'chat gpt-4o-mini', got 'response'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "genai_expected_attribute_missing",
+       "context": {
+        "missing_attribute": "server.address",
+        "operation": "chat"
+       },
+       "message": "Span 'response' (operation 'chat') is missing expected attribute 'server.address'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "response"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "e32deb8cdc027dc8",
+    "parent_span_id": "54e8b93a2111dec0",
+    "start_time": "2026-12-21T10:12:50.705250048+00:00",
+    "end_time": "2026-12-21T10:12:50.722152960+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "turn",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "turn"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "turn"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "54e8b93a2111dec0",
+    "parent_span_id": "4d4983a6d774abf7",
+    "start_time": "2026-12-21T10:12:50.704765952+00:00",
+    "end_time": "2026-12-21T10:12:50.723195136+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "weather_agent",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "graph.node.id",
+      "value": "weather_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "graph.node.id"
+         },
+         "message": "Attribute 'graph.node.id' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "weather_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "agent.name",
+      "value": "weather_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "agent.name"
+         },
+         "message": "Attribute 'agent.name' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "weather_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "openinference.span.kind",
+      "value": "AGENT",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "weather_agent"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "invoke_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "weather_agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     },
+     {
+      "name": "gen_ai.agent.name",
+      "value": "weather_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.agent.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.agent.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "weather_agent"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "invoke_agent weather_agent",
+        "keyed_attr": "gen_ai.agent.name",
+        "operation": "invoke_agent"
+       },
+       "message": "invoke_agent span name should be 'invoke_agent weather_agent', got 'weather_agent'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "weather_agent"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'weather_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "weather_agent"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "4d4983a6d774abf7",
+    "parent_span_id": "9bede2eb50937806",
+    "start_time": "2026-12-21T10:12:50.603992832+00:00",
+    "end_time": "2026-12-21T10:12:50.723303168+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "bench_agent_tool",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "CHAIN",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "bench_agent_tool"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'bench_agent_tool' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "bench_agent_tool"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "9bede2eb50937806",
+    "parent_span_id": "47821a4cb68a6683",
+    "start_time": "2026-12-21T10:12:50.603728896+00:00",
+    "end_time": "2026-12-21T10:12:50.723362816+00:00"
+   }
+  },
+  {
+   "span": {
+    "name": "bench_agent_tool",
+    "kind": "internal",
+    "status": {
+     "code": "ok",
+     "message": ""
+    },
+    "attributes": [
+     {
+      "name": "openinference.span.kind",
+      "value": "AGENT",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "missing_attribute",
+         "context": {
+          "attribute_key": "openinference.span.kind"
+         },
+         "message": "Attribute 'openinference.span.kind' does not exist in the registry.",
+         "level": "violation",
+         "signal_type": "span",
+         "signal_name": "bench_agent_tool"
+        }
+       ],
+       "highest_advice_level": "violation"
+      }
+     },
+     {
+      "name": "gen_ai.operation.name",
+      "value": "invoke_agent",
+      "type": "string",
+      "live_check_result": {
+       "all_advice": [
+        {
+         "type": "PolicyFinding",
+         "id": "not_stable",
+         "context": {
+          "attribute_key": "gen_ai.operation.name",
+          "stability": "development"
+         },
+         "message": "Attribute 'gen_ai.operation.name' is not stable; stability = development.",
+         "level": "improvement",
+         "signal_type": "span",
+         "signal_name": "bench_agent_tool"
+        }
+       ],
+       "highest_advice_level": "improvement"
+      }
+     }
+    ],
+    "span_events": [],
+    "span_links": [],
+    "live_check_result": {
+     "all_advice": [
+      {
+       "type": "PolicyFinding",
+       "id": "genai_span_name_format",
+       "context": {
+        "expected_form": "invoke_agent",
+        "keyed_attr": "gen_ai.agent.name",
+        "operation": "invoke_agent"
+       },
+       "message": "invoke_agent span name should be 'invoke_agent', got 'bench_agent_tool'",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "bench_agent_tool"
+      },
+      {
+       "type": "PolicyFinding",
+       "id": "span_status_ok_set_by_instrumentation",
+       "context": {
+        "status_code": "ok"
+       },
+       "message": "Span 'bench_agent_tool' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).",
+       "level": "violation",
+       "signal_type": "span",
+       "signal_name": "bench_agent_tool"
+      }
+     ],
+     "highest_advice_level": "violation"
+    },
+    "trace_id": "444d0dd50ecd4d78157aa98f1039e8c5",
+    "span_id": "47821a4cb68a6683",
+    "start_time": "2026-12-21T10:12:50.603670+00:00",
+    "end_time": "2026-12-21T10:12:50.723419+00:00"
+   }
+  }
+ ],
+ "statistics": {
+  "total_entities": 117,
+  "total_entities_by_type": {
+   "resource": 1,
+   "span": 8,
+   "attribute": 107,
+   "instrumentation_scope": 1
+  },
+  "total_advisories": 117,
+  "advice_level_counts": {
+   "violation": 82,
+   "improvement": 35
+  },
+  "highest_advice_level_counts": {
+   "violation": 75,
+   "improvement": 35
+  },
+  "no_advice_count": 7,
+  "advice_type_counts": {
+   "span_status_ok_set_by_instrumentation": 8,
+   "genai_expected_attribute_missing": 2,
+   "genai_span_name_format": 5,
+   "missing_attribute": 67,
+   "not_stable": 35
+  },
+  "advice_message_counts": {
+   "Span 'turn' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 2,
+   "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.1.message.content' does not exist in the registry.": 2,
+   "Span 'response' (operation 'chat') is missing expected attribute 'server.address'": 2,
+   "Attribute 'gen_ai.response.finish_reasons' is not stable; stability = development.": 2,
+   "Attribute 'input.mime_type' does not exist in the registry.": 3,
+   "Span 'get_weather' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'gen_ai.tool.call.result' is not stable; stability = development.": 1,
+   "Span 'bench_agent_tool' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 2,
+   "Attribute 'llm.finish_reason' does not exist in the registry.": 2,
+   "Attribute 'llm.token_count.completion' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.0.message.content' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.tool.type' is not stable; stability = development.": 1,
+   "Attribute 'llm.token_count.prompt_details.cache_write' does not exist in the registry.": 2,
+   "Attribute 'tool.description' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.2.message.role' does not exist in the registry.": 1,
+   "Attribute 'llm.invocation_parameters' does not exist in the registry.": 2,
+   "Attribute 'gen_ai.usage.output_tokens' is not stable; stability = development.": 2,
+   "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.name' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.input.messages' is not stable; stability = development.": 2,
+   "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.function.name' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.contents.0.message_content.type' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.3.message.role' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.id' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.operation.name' is not stable; stability = development.": 5,
+   "Attribute 'llm.output_messages.0.message.contents.0.message_content.text' does not exist in the registry.": 1,
+   "Attribute 'output.value' does not exist in the registry.": 3,
+   "invoke_agent span name should be 'invoke_agent weather_agent', got 'weather_agent'": 1,
+   "Attribute 'graph.node.id' does not exist in the registry.": 1,
+   "invoke_agent span name should be 'invoke_agent', got 'bench_agent_tool'": 1,
+   "Attribute 'input.value' does not exist in the registry.": 3,
+   "Attribute 'gen_ai.response.model' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.response.id' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.tool.description' is not stable; stability = development.": 1,
+   "Attribute 'llm.tools.0.tool.json_schema' does not exist in the registry.": 2,
+   "Attribute 'llm.token_count.prompt_details.cache_read' does not exist in the registry.": 2,
+   "Attribute 'llm.input_messages.3.message.content' does not exist in the registry.": 1,
+   "Attribute 'llm.model_name' does not exist in the registry.": 2,
+   "Attribute 'gen_ai.output.messages' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.tool.name' is not stable; stability = development.": 1,
+   "Attribute 'llm.token_count.prompt' does not exist in the registry.": 2,
+   "Attribute 'tool.parameters' does not exist in the registry.": 1,
+   "Attribute 'llm.token_count.total' does not exist in the registry.": 2,
+   "chat span name should be 'chat gpt-4o-mini', got 'response'": 2,
+   "Attribute 'llm.token_count.completion_details.reasoning' does not exist in the registry.": 2,
+   "Attribute 'llm.system' does not exist in the registry.": 2,
+   "Attribute 'gen_ai.usage.cache_read.input_tokens' is not stable; stability = development.": 2,
+   "Attribute 'llm.output_messages.0.message.content' does not exist in the registry.": 1,
+   "Attribute 'llm.output_messages.0.message.role' does not exist in the registry.": 2,
+   "Attribute 'gen_ai.agent.name' is not stable; stability = development.": 1,
+   "execute_tool span name should be 'execute_tool get_weather', got 'get_weather'": 1,
+   "Attribute 'gen_ai.request.model' is not stable; stability = development.": 2,
+   "Attribute 'llm.input_messages.0.message.role' does not exist in the registry.": 1,
+   "Span 'response' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 2,
+   "Attribute 'llm.input_messages.1.message.role' does not exist in the registry.": 2,
+   "Attribute 'gen_ai.tool.definitions' is not stable; stability = development.": 2,
+   "Attribute 'tool.name' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.provider.name' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.tool.call.arguments' is not stable; stability = development.": 1,
+   "Attribute 'llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments' does not exist in the registry.": 1,
+   "Attribute 'agent.name' does not exist in the registry.": 1,
+   "Attribute 'output.mime_type' does not exist in the registry.": 2,
+   "Span 'weather_agent' has status.code='ok'; instrumentations must leave status UNSET on success (OK is reserved for application code).": 1,
+   "Attribute 'openinference.span.kind' does not exist in the registry.": 8,
+   "Attribute 'llm.input_messages.2.message.tool_calls.0.tool_call.id' does not exist in the registry.": 1,
+   "Attribute 'llm.input_messages.3.message.tool_call_id' does not exist in the registry.": 1,
+   "Attribute 'gen_ai.usage.input_tokens' is not stable; stability = development.": 2,
+   "Attribute 'gen_ai.usage.cache_write.input_tokens' is not stable; stability = development.": 2
+  },
+  "seen_registry_attributes": {
+   "openai.response.system_fingerprint": 0,
+   "gen_ai.evaluation.score.label": 0,
+   "gen_ai.tool.call.arguments": 1,
+   "aws.bedrock.guardrail.id": 0,
+   "gen_ai.request.reasoning.level": 0,
+   "gen_ai.usage.text.cache_read.input_tokens": 0,
+   "gen_ai.request.presence_penalty": 0,
+   "exception.message": 0,
+   "openai.response.service_tier": 0,
+   "mcp.protocol.version": 0,
+   "error.type": 0,
+   "gen_ai.memory.query.text": 0,
+   "gen_ai.tool.definitions_ref": 0,
+   "gen_ai.memory.store.id": 0,
+   "client.address": 0,
+   "a2a.tenant": 0,
+   "a2a.task.state": 0,
+   "openai.api.type": 0,
+   "gen_ai.request.previous_response.id": 0,
+   "gen_ai.request.temperature": 0,
+   "gen_ai.provider.name": 2,
+   "gen_ai.usage.image.input_tokens": 0,
+   "rpc.status_code": 0,
+   "gen_ai.skill.name": 0,
+   "gen_ai.retrieval.top_k": 0,
+   "gen_ai.agent.name": 1,
+   "a2a.method.name": 0,
+   "gen_ai.response.id": 2,
+   "server.port": 0,
+   "gen_ai.operation.name": 5,
+   "gen_ai.embeddings.dimension.count": 0,
+   "gen_ai.skill.source.uri": 0,
+   "gen_ai.request.frequency_penalty": 0,
+   "network.protocol.name": 0,
+   "gen_ai.data_source.id": 0,
+   "gen_ai.input.messages": 2,
+   "gen_ai.request.max_tokens": 0,
+   "gen_ai.retrieval.query.text": 0,
+   "gen_ai.tool.call.result": 1,
+   "gen_ai.evaluation.name": 0,
+   "jsonrpc.protocol.version": 0,
+   "gen_ai.agent.version": 0,
+   "gen_ai.evaluation.score.value": 0,
+   "gen_ai.system_instructions_ref": 0,
+   "gen_ai.transfer.mode": 0,
+   "mcp.resource.uri": 0,
+   "a2a.message.id": 0,
+   "gen_ai.memory.record.id": 0,
+   "gen_ai.usage.output_tokens": 2,
+   "gen_ai.usage.cache_write.input_tokens": 2,
+   "gen_ai.usage.text.input_tokens": 0,
+   "gen_ai.usage.input_tokens": 2,
+   "gen_ai.token.modality": 0,
+   "gen_ai.retrieval.documents": 0,
+   "gen_ai.usage.audio.cache_read.input_tokens": 0,
+   "a2a.protocol.version": 0,
+   "gen_ai.prompt.name": 0,
+   "gen_ai.realtime_session.id": 0,
+   "gen_ai.skill.description": 0,
+   "gen_ai.request.stream": 0,
+   "gen_ai.response.finish_reasons": 2,
+   "gen_ai.response.model": 2,
+   "gen_ai.request.stop_sequences": 0,
+   "gen_ai.memory.records": 0,
+   "mcp.session.id": 0,
+   "gen_ai.conversation.compacted": 0,
+   "gen_ai.output.messages": 2,
+   "gen_ai.prompt.variables": 0,
+   "gen_ai.usage.audio.input_tokens": 0,
+   "a2a.message.reference_task_ids": 0,
+   "gen_ai.usage.image.cache_read.input_tokens": 0,
+   "gen_ai.prompt.version": 0,
+   "mcp.method.name": 0,
+   "gen_ai.usage.image.output_tokens": 0,
+   "gen_ai.main_agent.id": 0,
+   "gen_ai.usage.text.output_tokens": 0,
+   "gen_ai.tool.type": 1,
+   "gen_ai.usage.cache_read.input_tokens": 2,
+   "a2a.task.id": 0,
+   "gen_ai.request.stream_cursor": 0,
+   "gen_ai.response.time_to_first_chunk": 0,
+   "gen_ai.tool.description": 1,
+   "gen_ai.system_instructions": 0,
+   "gen_ai.output.type": 0,
+   "gen_ai.agent.id": 0,
+   "gen_ai.request.choice.count": 0,
+   "gen_ai.main_agent.description": 0,
+   "exception.type": 0,
+   "network.transport": 0,
+   "gen_ai.usage.audio.output_tokens": 0,
+   "jsonrpc.request.id": 0,
+   "client.port": 0,
+   "gen_ai.request.top_k": 0,
+   "gen_ai.tool.name": 1,
+   "gen_ai.output.messages_ref": 0,
+   "network.protocol.version": 0,
+   "gen_ai.main_agent.name": 0,
+   "gen_ai.input.messages_ref": 0,
+   "exception.stacktrace": 0,
+   "aws.bedrock.knowledge_base.id": 0,
+   "gen_ai.request.encoding_formats": 0,
+   "gen_ai.request.seed": 0,
+   "gen_ai.agent.description": 0,
+   "gen_ai.request.top_p": 0,
+   "gen_ai.transfer.target.name": 0,
+   "gen_ai.request.model": 2,
+   "gen_ai.skill.resource.name": 0,
+   "gen_ai.tool.call.id": 0,
+   "gen_ai.tool.definitions": 2,
+   "gen_ai.memory.record.count": 0,
+   "gen_ai.conversation.id": 0,
+   "gen_ai.evaluation.explanation": 0,
+   "openai.request.service_tier": 0,
+   "server.address": 0,
+   "gen_ai.usage.reasoning.output_tokens": 0,
+   "gen_ai.response.status": 0
+  },
+  "seen_non_registry_attributes": {
+   "llm.system": 2,
+   "llm.input_messages.1.message.role": 2,
+   "llm.tools.0.tool.json_schema": 2,
+   "llm.token_count.prompt": 2,
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.name": 1,
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments": 1,
+   "llm.finish_reason": 2,
+   "llm.output_messages.0.message.content": 1,
+   "llm.output_messages.0.message.tool_calls.0.tool_call.id": 1,
+   "llm.token_count.completion": 2,
+   "telemetry.sdk.language": 1,
+   "llm.token_count.total": 2,
+   "llm.token_count.completion_details.reasoning": 2,
+   "llm.output_messages.0.message.contents.0.message_content.type": 1,
+   "tool.parameters": 1,
+   "tool.description": 1,
+   "llm.input_messages.0.message.content": 1,
+   "llm.model_name": 2,
+   "input.mime_type": 3,
+   "llm.input_messages.2.message.role": 1,
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.name": 1,
+   "llm.output_messages.0.message.contents.0.message_content.text": 1,
+   "llm.input_messages.2.message.tool_calls.0.tool_call.id": 1,
+   "input.value": 3,
+   "tool.name": 1,
+   "output.mime_type": 2,
+   "telemetry.sdk.version": 1,
+   "llm.output_messages.0.message.role": 2,
+   "telemetry.sdk.name": 1,
+   "service.name": 1,
+   "llm.invocation_parameters": 2,
+   "llm.input_messages.1.message.content": 2,
+   "llm.input_messages.3.message.content": 1,
+   "output.value": 3,
+   "agent.name": 1,
+   "graph.node.id": 1,
+   "llm.token_count.prompt_details.cache_read": 2,
+   "llm.input_messages.3.message.role": 1,
+   "service.instance.id": 1,
+   "llm.token_count.prompt_details.cache_write": 2,
+   "llm.input_messages.3.message.tool_call_id": 1,
+   "llm.input_messages.0.message.role": 1,
+   "openinference.span.kind": 8,
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments": 1
+  },
+  "seen_registry_metrics": {
+   "gen_ai.invoke_agent.inference_calls": 0,
+   "gen_ai.server.time_per_output_token": 0,
+   "gen_ai.client.operation.duration": 0,
+   "mcp.client.operation.duration": 0,
+   "gen_ai.client.inference.usage.reasoning.output_tokens": 0,
+   "gen_ai.client.inference.usage.cache_write.input_tokens": 0,
+   "gen_ai.client.inference.operation.input_tokens": 0,
+   "gen_ai.client.inference.time_per_output_chunk": 0,
+   "gen_ai.retrieval.duration": 0,
+   "gen_ai.client.inference.usage.cache_read.input_tokens": 0,
+   "gen_ai.invoke_agent.tool_calls": 0,
+   "gen_ai.client.inference.usage.input_tokens": 0,
+   "gen_ai.client.inference.usage.output_tokens": 0,
+   "gen_ai.execute_tool.duration": 0,
+   "gen_ai.server.request.duration": 0,
+   "gen_ai.client.inference.time_to_first_chunk": 0,
+   "mcp.client.session.duration": 0,
+   "gen_ai.client.invoke_agent.duration": 0,
+   "mcp.server.operation.duration": 0,
+   "mcp.server.session.duration": 0,
+   "gen_ai.client.embeddings.operation.input_tokens": 0,
+   "gen_ai.client.inference.duration": 0,
+   "gen_ai.server.time_to_first_token": 0,
+   "gen_ai.client.inference.operation.output_tokens": 0,
+   "gen_ai.client.embeddings.duration": 0,
+   "gen_ai.invoke_agent.duration": 0
+  },
+  "seen_non_registry_metrics": {},
+  "seen_registry_events": {
+   "gen_ai.client.realtime_session.started": 0,
+   "gen_ai.evaluation.result": 0,
+   "gen_ai.client.invoke_agent.exception": 0,
+   "gen_ai.client.inference.operation.details": 0,
+   "gen_ai.client.fetch_response.exception": 0,
+   "gen_ai.invoke_agent.exception": 0,
+   "gen_ai.client.embeddings.exception": 0,
+   "gen_ai.client.operation.exception": 0,
+   "gen_ai.execute_tool.exception": 0,
+   "gen_ai.client.realtime_session.ended": 0,
+   "gen_ai.client.inference.exception": 0
+  },
+  "seen_non_registry_events": {},
+  "registry_coverage": 0.12418301,
+  "matchers": []
+ }
+}

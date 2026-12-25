@@ -1,0 +1,2073 @@
+[
+ {
+  "config": "official-content",
+  "workloads": {
+   "agent_tool": {
+    "spans": 3,
+    "logs": 0,
+    "typed_spans": 3,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     3,
+     3
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     5,
+     24
+    ],
+    "span_names_ok": [
+     3,
+     3
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "chat": {
+    "spans": 1,
+    "logs": 1,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     10,
+     15
+    ],
+    "span_names_ok": [
+     1,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "gen_ai.input.messages (structured)",
+     "log-record event"
+    ],
+    "schema_valid": [
+     true,
+     true
+    ],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "error": {
+    "spans": 1,
+    "logs": 2,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     3,
+     15
+    ],
+    "span_names_ok": [
+     1,
+     1
+    ],
+    "tokens_truth": [],
+    "tokens_inference_spans": [
+     [
+      null,
+      null
+     ]
+    ],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 0,
+    "content": [
+     "gen_ai.input.messages (structured)",
+     "log-record event"
+    ],
+    "schema_valid": [
+     true
+    ],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": true,
+     "exception_event": false
+    }
+   },
+   "handoff": {
+    "spans": 4,
+    "logs": 0,
+    "typed_spans": 4,
+    "model_calls": 3,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     4,
+     4
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     5,
+     5
+    ],
+    "recommended": [
+     8,
+     35
+    ],
+    "span_names_ok": [
+     4,
+     4
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": "no hand-off span",
+    "error": null
+   },
+   "stream": {
+    "spans": 1,
+    "logs": 1,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     10,
+     15
+    ],
+    "span_names_ok": [
+     1,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      6
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      6
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "gen_ai.input.messages (structured)",
+     "log-record event"
+    ],
+    "schema_valid": [
+     true,
+     true
+    ],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "tool_error": {
+    "spans": 3,
+    "logs": 0,
+    "typed_spans": 3,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     3,
+     3
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     5,
+     24
+    ],
+    "span_names_ok": [
+     3,
+     3
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": true,
+     "exception_event": false
+    }
+   },
+   "tools": {
+    "spans": 2,
+    "logs": 2,
+    "typed_spans": 2,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 2,
+    "kind_ok": [
+     2,
+     2
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     18,
+     30
+    ],
+    "span_names_ok": [
+     2,
+     2
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "gen_ai.input.messages (structured)",
+     "log-record event"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   }
+  },
+  "attribute_keys": {
+   "current": 23,
+   "unregistered": 2
+  },
+  "unregistered_keys": [
+   "gen_ai.agent.invocation.root",
+   "gen_ai.response.service_tier"
+  ]
+ },
+ {
+  "config": "official-default",
+  "workloads": {
+   "agent_tool": {
+    "spans": 3,
+    "logs": 0,
+    "typed_spans": 3,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     3,
+     3
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     5,
+     24
+    ],
+    "span_names_ok": [
+     3,
+     3
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "chat": {
+    "spans": 1,
+    "logs": 1,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     10,
+     15
+    ],
+    "span_names_ok": [
+     1,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "error": {
+    "spans": 1,
+    "logs": 2,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     3,
+     15
+    ],
+    "span_names_ok": [
+     1,
+     1
+    ],
+    "tokens_truth": [],
+    "tokens_inference_spans": [
+     [
+      null,
+      null
+     ]
+    ],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 0,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": true,
+     "exception_event": false
+    }
+   },
+   "handoff": {
+    "spans": 4,
+    "logs": 0,
+    "typed_spans": 4,
+    "model_calls": 3,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     4,
+     4
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     5,
+     5
+    ],
+    "recommended": [
+     8,
+     35
+    ],
+    "span_names_ok": [
+     4,
+     4
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": "no hand-off span",
+    "error": null
+   },
+   "stream": {
+    "spans": 1,
+    "logs": 1,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     10,
+     15
+    ],
+    "span_names_ok": [
+     1,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      6
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      6
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "tool_error": {
+    "spans": 3,
+    "logs": 0,
+    "typed_spans": 3,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     3,
+     3
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     5,
+     24
+    ],
+    "span_names_ok": [
+     3,
+     3
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": true,
+     "exception_event": false
+    }
+   },
+   "tools": {
+    "spans": 2,
+    "logs": 2,
+    "typed_spans": 2,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 2,
+    "kind_ok": [
+     2,
+     2
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     16,
+     30
+    ],
+    "span_names_ok": [
+     2,
+     2
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "none"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     "https://opentelemetry.io/schemas/semconv-genai-dev/0.1.0-dev"
+    ],
+    "handoff": null,
+    "error": null
+   }
+  },
+  "attribute_keys": {
+   "current": 18,
+   "unregistered": 2
+  },
+  "unregistered_keys": [
+   "gen_ai.agent.invocation.root",
+   "gen_ai.response.service_tier"
+  ]
+ },
+ {
+  "config": "openinference-default",
+  "workloads": {
+   "agent_tool": {
+    "spans": 8,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 8,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "chat": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 1,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 1,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "error": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 1,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 0,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": false,
+     "exception_event": true
+    }
+   },
+   "handoff": {
+    "spans": 12,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 3,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 12,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": "own hand-off span, target named",
+    "error": null
+   },
+   "stream": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 1,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 1,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [
+     [
+      25,
+      6
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "tool_error": {
+    "spans": 8,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 7,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": false,
+     "exception_event": false
+    }
+   },
+   "tools": {
+    "spans": 2,
+    "logs": 0,
+    "typed_spans": 0,
+    "model_calls": 2,
+    "inference_spans": 0,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     0
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 2,
+    "required": [
+     0,
+     0
+    ],
+    "recommended": [
+     0,
+     0
+    ],
+    "span_names_ok": [
+     0,
+     0
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "tokens_inference_spans": [],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   }
+  },
+  "attribute_keys": {
+   "unregistered": 47,
+   "current": 2
+  },
+  "unregistered_keys": [
+   "agent.name",
+   "graph.node.id",
+   "graph.node.parent_id",
+   "input.mime_type",
+   "input.value",
+   "llm.finish_reason",
+   "llm.input_messages.0.message.content",
+   "llm.input_messages.0.message.role",
+   "llm.input_messages.1.message.content",
+   "llm.input_messages.1.message.role",
+   "llm.input_messages.2.message.role",
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+   "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+   "llm.input_messages.3.message.content",
+   "llm.input_messages.3.message.role",
+   "llm.input_messages.3.message.tool_call_id",
+   "llm.input_messages.4.message.role",
+   "llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments",
+   "llm.input_messages.4.message.tool_calls.0.tool_call.function.name",
+   "llm.input_messages.4.message.tool_calls.0.tool_call.id",
+   "llm.input_messages.5.message.content",
+   "llm.input_messages.5.message.role",
+   "llm.input_messages.5.message.tool_call_id",
+   "llm.invocation_parameters",
+   "llm.model_name",
+   "llm.output_messages.0.message.content",
+   "llm.output_messages.0.message.contents.0.message_content.text",
+   "llm.output_messages.0.message.contents.0.message_content.type",
+   "llm.output_messages.0.message.role",
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+   "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+   "llm.system",
+   "llm.token_count.completion",
+   "llm.token_count.completion_details.reasoning",
+   "llm.token_count.prompt",
+   "llm.token_count.prompt_details.cache_read",
+   "llm.token_count.prompt_details.cache_write",
+   "llm.token_count.total",
+   "llm.tools.0.tool.json_schema",
+   "openinference.span.kind",
+   "output.mime_type",
+   "output.value",
+   "tool.description",
+   "tool.name",
+   "tool.parameters"
+  ]
+ },
+ {
+  "config": "openinference-genai",
+  "workloads": {
+   "agent_tool": {
+    "spans": 8,
+    "logs": 0,
+    "typed_spans": 5,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     3,
+     5
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 8,
+    "required": [
+     8,
+     8
+    ],
+    "recommended": [
+     16,
+     54
+    ],
+    "span_names_ok": [
+     0,
+     5
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "chat": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 1,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     10,
+     15
+    ],
+    "span_names_ok": [
+     0,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "error": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     3,
+     15
+    ],
+    "span_names_ok": [
+     0,
+     1
+    ],
+    "tokens_truth": [],
+    "tokens_inference_spans": [
+     [
+      null,
+      null
+     ]
+    ],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 0,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": false,
+     "exception_event": true
+    }
+   },
+   "handoff": {
+    "spans": 12,
+    "logs": 0,
+    "typed_spans": 8,
+    "model_calls": 3,
+    "inference_spans": 3,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     5,
+     8
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 12,
+    "required": [
+     12,
+     13
+    ],
+    "recommended": [
+     24,
+     82
+    ],
+    "span_names_ok": [
+     0,
+     8
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": "own hand-off span, target named",
+    "error": null
+   },
+   "stream": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 1,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     10,
+     15
+    ],
+    "span_names_ok": [
+     0,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      6
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      6
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "tool_error": {
+    "spans": 8,
+    "logs": 0,
+    "typed_spans": 5,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     3,
+     5
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 7,
+    "required": [
+     8,
+     8
+    ],
+    "recommended": [
+     16,
+     54
+    ],
+    "span_names_ok": [
+     0,
+     5
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": false,
+     "exception_event": false
+    }
+   },
+   "tools": {
+    "spans": 2,
+    "logs": 0,
+    "typed_spans": 2,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 0,
+    "kind_ok": [
+     0,
+     2
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 2,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     18,
+     30
+    ],
+    "span_names_ok": [
+     0,
+     2
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "gen_ai.input.messages (JSON string)",
+     "vendor attributes (input.*)",
+     "vendor attributes (llm.*)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   }
+  },
+  "attribute_keys": {
+   "unregistered": 47,
+   "current": 24
+  },
+  "unregistered_keys": [
+   "agent.name",
+   "graph.node.id",
+   "graph.node.parent_id",
+   "input.mime_type",
+   "input.value",
+   "llm.finish_reason",
+   "llm.input_messages.0.message.content",
+   "llm.input_messages.0.message.role",
+   "llm.input_messages.1.message.content",
+   "llm.input_messages.1.message.role",
+   "llm.input_messages.2.message.role",
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+   "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+   "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+   "llm.input_messages.3.message.content",
+   "llm.input_messages.3.message.role",
+   "llm.input_messages.3.message.tool_call_id",
+   "llm.input_messages.4.message.role",
+   "llm.input_messages.4.message.tool_calls.0.tool_call.function.arguments",
+   "llm.input_messages.4.message.tool_calls.0.tool_call.function.name",
+   "llm.input_messages.4.message.tool_calls.0.tool_call.id",
+   "llm.input_messages.5.message.content",
+   "llm.input_messages.5.message.role",
+   "llm.input_messages.5.message.tool_call_id",
+   "llm.invocation_parameters",
+   "llm.model_name",
+   "llm.output_messages.0.message.content",
+   "llm.output_messages.0.message.contents.0.message_content.text",
+   "llm.output_messages.0.message.contents.0.message_content.type",
+   "llm.output_messages.0.message.role",
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+   "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+   "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+   "llm.system",
+   "llm.token_count.completion",
+   "llm.token_count.completion_details.reasoning",
+   "llm.token_count.prompt",
+   "llm.token_count.prompt_details.cache_read",
+   "llm.token_count.prompt_details.cache_write",
+   "llm.token_count.total",
+   "llm.tools.0.tool.json_schema",
+   "openinference.span.kind",
+   "output.mime_type",
+   "output.value",
+   "tool.description",
+   "tool.name",
+   "tool.parameters"
+  ]
+ },
+ {
+  "config": "openllmetry-default",
+  "workloads": {
+   "agent_tool": {
+    "spans": 5,
+    "logs": 0,
+    "typed_spans": 4,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 2,
+    "kind_ok": [
+     4,
+     4
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 5,
+    "required": [
+     7,
+     7
+    ],
+    "recommended": [
+     14,
+     43
+    ],
+    "span_names_ok": [
+     0,
+     4
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "chat": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     8,
+     15
+    ],
+    "span_names_ok": [
+     0,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "error": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     1,
+     15
+    ],
+    "span_names_ok": [
+     0,
+     1
+    ],
+    "tokens_truth": [],
+    "tokens_inference_spans": [
+     [
+      null,
+      null
+     ]
+    ],
+    "input_tokens_sum_all_spans": 0,
+    "input_tokens_truth_sum": 0,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": true,
+     "exception_event": true
+    }
+   },
+   "handoff": {
+    "spans": 8,
+    "logs": 0,
+    "typed_spans": 6,
+    "model_calls": 3,
+    "inference_spans": 3,
+    "inference_client_kind": 3,
+    "kind_ok": [
+     6,
+     6
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 8,
+    "required": [
+     10,
+     10
+    ],
+    "recommended": [
+     21,
+     69
+    ],
+    "span_names_ok": [
+     0,
+     6
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": "own hand-off span, no target",
+    "error": null
+   },
+   "stream": {
+    "spans": 1,
+    "logs": 0,
+    "typed_spans": 1,
+    "model_calls": 1,
+    "inference_spans": 1,
+    "inference_client_kind": 1,
+    "kind_ok": [
+     1,
+     1
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 1,
+    "required": [
+     2,
+     2
+    ],
+    "recommended": [
+     8,
+     15
+    ],
+    "span_names_ok": [
+     0,
+     1
+    ],
+    "tokens_truth": [
+     [
+      25,
+      6
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      6
+     ]
+    ],
+    "input_tokens_sum_all_spans": 25,
+    "input_tokens_truth_sum": 25,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   },
+   "tool_error": {
+    "spans": 5,
+    "logs": 0,
+    "typed_spans": 4,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 2,
+    "kind_ok": [
+     4,
+     4
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 4,
+    "required": [
+     7,
+     7
+    ],
+    "recommended": [
+     14,
+     43
+    ],
+    "span_names_ok": [
+     0,
+     4
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      12
+     ]
+    ],
+    "input_tokens_sum_all_spans": 50,
+    "input_tokens_truth_sum": 50,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": {
+     "error_status": true,
+     "error_type": false,
+     "exception_event": false
+    }
+   },
+   "tools": {
+    "spans": 2,
+    "logs": 0,
+    "typed_spans": 2,
+    "model_calls": 2,
+    "inference_spans": 2,
+    "inference_client_kind": 2,
+    "kind_ok": [
+     2,
+     2
+    ],
+    "error_type_without_error": 0,
+    "status_ok_set": 0,
+    "required": [
+     4,
+     4
+    ],
+    "recommended": [
+     14,
+     30
+    ],
+    "span_names_ok": [
+     0,
+     2
+    ],
+    "tokens_truth": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "tokens_inference_spans": [
+     [
+      25,
+      12
+     ],
+     [
+      50,
+      20
+     ]
+    ],
+    "input_tokens_sum_all_spans": 75,
+    "input_tokens_truth_sum": 75,
+    "content": [
+     "gen_ai.input.messages (JSON string)"
+    ],
+    "schema_valid": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "schema_url": [
+     ""
+    ],
+    "handoff": null,
+    "error": null
+   }
+  },
+  "attribute_keys": {
+   "current": 21,
+   "unregistered": 7
+  },
+  "unregistered_keys": [
+   "gen_ai.handoff.from_agent",
+   "gen_ai.is_streaming",
+   "gen_ai.openai.api_base",
+   "gen_ai.usage.reasoning_tokens",
+   "gen_ai.usage.total_tokens",
+   "traceloop.span.kind",
+   "traceloop.workflow.name"
+  ]
+ }
+]

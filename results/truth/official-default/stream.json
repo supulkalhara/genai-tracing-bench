@@ -1,0 +1,224 @@
+{
+ "family": "official",
+ "workload": "stream",
+ "calls": [
+  {
+   "stream_chunks": [
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "",
+        "function_call": null,
+        "refusal": null,
+        "role": "assistant",
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": "default",
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "This ",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "is ",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "a ",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "mock ",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "streamed ",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "response.",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": null,
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": null
+    },
+    {
+     "id": "chatcmpl-mock-stream-001",
+     "choices": [
+      {
+       "delta": {
+        "audio": null,
+        "content": "",
+        "function_call": null,
+        "refusal": null,
+        "role": null,
+        "tool_calls": null
+       },
+       "index": 0,
+       "finish_reason": "stop",
+       "logprobs": null
+      }
+     ],
+     "created": 1700000000,
+     "model": "gpt-4o-mini",
+     "object": "chat.completion.chunk",
+     "moderation": null,
+     "obfuscation": null,
+     "service_tier": null,
+     "system_fingerprint": null,
+     "usage": {
+      "completion_tokens": 6,
+      "prompt_tokens": 25,
+      "total_tokens": 31,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+     }
+    }
+   ]
+  }
+ ]
+}
