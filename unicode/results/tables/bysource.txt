@@ -1,0 +1,6 @@
+src      lang      n   exact%   split%  mean kept
+native   si      500     1.6%    35.6%       14.7
+parallel en      400    46.2%     0.0%       66.1
+parallel si      400     1.8%    36.2%       16.3
+prose    si      240     0.0%    41.2%       15.6
+prose    ta      248     0.0%    35.9%       15.6

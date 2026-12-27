@@ -1,0 +1,5 @@
+truncated_spans 121031
+dropped_count_nonzero 0
+sentinel_intact 121031
+json_unparseable 96605
+cluster_split 15095

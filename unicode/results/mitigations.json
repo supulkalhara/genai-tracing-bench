@@ -1,0 +1,409 @@
+{
+ "JSON string, escaped": {
+  "en": {
+   "n": 400,
+   "full": 185,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 66.1
+  },
+  "si": {
+   "n": 400,
+   "full": 7,
+   "split": 145,
+   "detectable": false,
+   "mean_kept": 16.3
+  },
+  "hi": {
+   "n": 400,
+   "full": 3,
+   "split": 193,
+   "detectable": false,
+   "mean_kept": 15.5
+  },
+  "ko": {
+   "n": 400,
+   "full": 34,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 18.5
+  },
+  "am": {
+   "n": 400,
+   "full": 9,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 16.9
+  }
+ },
+ "JSON string, literal": {
+  "en": {
+   "n": 400,
+   "full": 182,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 65.9
+  },
+  "si": {
+   "n": 400,
+   "full": 212,
+   "split": 44,
+   "detectable": false,
+   "mean_kept": 63.2
+  },
+  "hi": {
+   "n": 400,
+   "full": 186,
+   "split": 66,
+   "detectable": false,
+   "mean_kept": 65.2
+  },
+  "ko": {
+   "n": 400,
+   "full": 333,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 45.4
+  },
+  "am": {
+   "n": 400,
+   "full": 274,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 54.2
+  }
+ },
+ "structured value": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 21,
+   "detectable": false,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 310,
+   "split": 29,
+   "detectable": false,
+   "mean_kept": 83.3
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 63.7
+  }
+ },
+ "structured + NFC first": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 21,
+   "detectable": false,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 309,
+   "split": 29,
+   "detectable": false,
+   "mean_kept": 83.3
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 63.7
+  }
+ },
+ "span event": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 21,
+   "detectable": false,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 310,
+   "split": 29,
+   "detectable": false,
+   "mean_kept": 83.3
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 63.7
+  }
+ },
+ "no SDK limit": {
+  "en": {
+   "n": 400,
+   "full": 400,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 96.8
+  },
+  "si": {
+   "n": 400,
+   "full": 400,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 89.6
+  },
+  "hi": {
+   "n": 400,
+   "full": 400,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 93.7
+  },
+  "ko": {
+   "n": 400,
+   "full": 400,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 49.5
+  },
+  "am": {
+   "n": 400,
+   "full": 400,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 65.5
+  }
+ },
+ "producer cut: chars": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 21,
+   "detectable": false,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 310,
+   "split": 29,
+   "detectable": false,
+   "mean_kept": 83.3
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 63.7
+  }
+ },
+ "producer cut: utf16": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 21,
+   "detectable": false,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 310,
+   "split": 29,
+   "detectable": false,
+   "mean_kept": 83.3
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 63.7
+  }
+ },
+ "producer cut: utf8 bytes": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.4
+  },
+  "si": {
+   "n": 400,
+   "full": 94,
+   "split": 89,
+   "detectable": false,
+   "mean_kept": 47.3
+  },
+  "hi": {
+   "n": 400,
+   "full": 77,
+   "split": 135,
+   "detectable": false,
+   "mean_kept": 47.8
+  },
+  "ko": {
+   "n": 400,
+   "full": 280,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 41.4
+  },
+  "am": {
+   "n": 400,
+   "full": 187,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 45.3
+  }
+ },
+ "producer cut: grapheme": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 310,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 83.2
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": false,
+   "mean_kept": 63.7
+  }
+ },
+ "grapheme + marker": {
+  "en": {
+   "n": 400,
+   "full": 300,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 85.5
+  },
+  "si": {
+   "n": 400,
+   "full": 315,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 80.0
+  },
+  "hi": {
+   "n": 400,
+   "full": 310,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 83.2
+  },
+  "ko": {
+   "n": 400,
+   "full": 394,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 49.4
+  },
+  "am": {
+   "n": 400,
+   "full": 364,
+   "split": 0,
+   "detectable": true,
+   "mean_kept": 63.7
+  }
+ }
+}
