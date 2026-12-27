@@ -13,7 +13,7 @@ authors:
   - family-names: Pushpakumara
     given-names: Supul Kalhara
     affiliation: Independent Researcher
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # fill once the iD is confirmed
+    orcid: "https://orcid.org/0009-0005-4858-1726"
 license: MIT
 repository-code: "https://github.com/supulkalhara/genai-tracing-bench"
 keywords:
