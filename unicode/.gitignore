@@ -2,3 +2,9 @@ __pycache__/
 .DS_Store
 .venv/
 results/sweep.jsonl
+sdks/node/node_modules/
+sdks/node/package-lock.json
+sdks/go/unicodestudy
+results/sdk-python.jsonl
+results/sdk-node.jsonl
+results/sdk-go.jsonl

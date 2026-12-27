@@ -38,6 +38,26 @@ Pinned for the published run: CPython 3.12.12, opentelemetry-sdk 1.46.2, protobu
 `fetch_corpus.py` reads rows over the datasets-server HTTP API, so no dataset is copied locally
 beyond `results/corpus.jsonl`.
 
+## Three SDKs
+
+`sdks/` holds the same probe written three times, so the comparison is between implementations
+rather than between programs: one string attribute, that SDK's own limit, the value read back
+after the SDK applied it.
+
+```bash
+"$HOME"/.cache/.../python sdks/python/probe.py  > results/sdk-python.jsonl
+(cd sdks/go   && go run .     ../../results/corpus.jsonl) > results/sdk-go.jsonl
+(cd sdks/node && npm install && node probe.mjs ../../results/corpus.jsonl) > results/sdk-node.jsonl
+python3 make_nonbmp.py          # 24 supplementary-plane fixtures
+python3 sdk_compare.py          # -> results/tables/sdks.tex and the agreement figures
+node sdks/node/surrogate_check.mjs   # the unpaired-surrogate case, shown byte by byte
+```
+
+Inside the basic multilingual plane all three retain exactly the same length, in all 106,444
+comparisons. Outside it the JavaScript SDK keeps half as much, because a JavaScript string is
+counted in UTF-16 code units, and it can leave an unpaired surrogate that reaches the wire as
+U+FFFD. Python 1.46.2, Go 1.40.0, `@opentelemetry/sdk-trace-base` 2.x.
+
 ## Files
 
 | File | What |
@@ -48,6 +68,8 @@ beyond `results/corpus.jsonl`.
 | `mitigations.py` | the eleven mechanisms of Table IV |
 | `analyze.py` | readable summaries |
 | `tables.py` | the LaTeX bodies the paper includes |
+| `make_nonbmp.py`, `sdk_compare.py` | the supplementary-plane fixture and the three-way comparison |
+| `sdks/` | the same probe in Python, Go and JavaScript |
 
 ## The three serialisation forms
 

@@ -1,0 +1,9 @@
+{
+  "name": "unicode-study-node",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/sdk-trace-base": "^2.0.0"
+  }
+}

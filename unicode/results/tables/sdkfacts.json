@@ -1,0 +1,9 @@
+{
+ "bmp_comparisons": 106444,
+ "bmp_identical": 106444,
+ "nonbmp_truncated": 84,
+ "node_keeps_fewer": 84,
+ "node_lone_surrogate": 4,
+ "python_lone_surrogate": 0,
+ "go_invalid_utf8": 0
+}
