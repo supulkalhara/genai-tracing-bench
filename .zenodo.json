@@ -1,0 +1,23 @@
+{
+  "title": "genai-tracing-bench: measuring what reaches an OpenTelemetry trace",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Pushpakumara, Supul Kalhara",
+      "affiliation": "Independent Researcher, Gampaha, Sri Lanka"
+    }
+  ],
+  "description": "<p>Benchmarks and evidence for two studies of OpenTelemetry GenAI tracing.</p><p><strong>Silent text loss under attribute limits.</strong> 8,188 public texts in eighteen writing systems passed through the OpenTelemetry SDK at thirteen attribute length limits in three serialisation forms, decoding the real OTLP protobuf: 319,332 spans. Includes the eleven-mechanism comparison and the same probe implemented in the Python, Go and JavaScript SDKs.</p><p><strong>Conformance.</strong> How tracing libraries emit, and open backends read, the GenAI semantic conventions.</p><p>No proprietary or employer data is used. Texts are redistributed as identifiers and measurements rather than as content where their licence requires it.</p>",
+  "keywords": [
+    "OpenTelemetry",
+    "distributed tracing",
+    "observability",
+    "Unicode",
+    "grapheme clusters",
+    "low-resource languages",
+    "Sinhala",
+    "GenAI semantic conventions"
+  ],
+  "access_right": "open"
+}
